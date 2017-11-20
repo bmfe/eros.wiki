@@ -3,7 +3,7 @@
 我们在 app 端**异步的存储**一些数据信息，并已经为您封装并返回`Promise`。
 
 #### set
-同步设置存储信息。
+> 同步设置存储信息。
 
 示例：
 
@@ -17,7 +17,7 @@ this.$storage.set('info', {
 .then(resData => {}, error => {})
 ```
 #### setSync
-异步设置存储信息。
+> 异步设置存储信息。
 
 示例：
 
@@ -27,7 +27,7 @@ this.$storage.setSync('name', 'weex-eros')
 
 #### get
 
-异步获取存储信息。
+> 异步获取存储信息。
 
 示例：
 
@@ -37,7 +37,7 @@ this.$storage.get('name').then(resData => {
 })
 ```
 #### getSync
-同步获取存储信息。
+> 同步获取存储信息。
 
 示例：
 
@@ -47,7 +47,7 @@ var result = this.$storage.getSync('name')
 
 #### delete
 
-异步删除一条信息。
+> 异步删除一条信息。
 
 示例：
 
@@ -57,7 +57,7 @@ this.$storage.delete('name').then(resData => {
 })
 ```
 #### deleteSync
-同步删除一条信息。
+> 同步删除一条信息。
 
 示例：
 
@@ -77,7 +77,7 @@ this.$storage.removeAll().then(resData => {
 })
 ```
 #### removeAllSync
-同步删除所有本地信息。
+> 同步删除所有本地信息。
 
 示例：
 
