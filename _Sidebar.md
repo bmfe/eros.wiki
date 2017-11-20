@@ -29,7 +29,7 @@
 
 ## 迁移指南
 
-* [2.0](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BBv2)
+* [1.0 -> 2.0](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BBv2)
 
 ## Q&A
 
