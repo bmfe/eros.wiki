@@ -10,22 +10,22 @@
 * [发布更新](https://github.com/bmfe/eros-template/wiki/%E5%8F%91%E5%B8%83%E6%9B%B4%E6%96%B0)
 
 ## widget
-* [使用]
-* [拓展]
-* [总览]
-* [$storage]
-* [$navigator]
-* [$share]
-* [$tools]
-* [$router]
-* [$axios]
-* [$event]
-* [$notice]
-* [$image]
-* [$geo]
-* [$camera]
-* [$pay]
-* [$font]
+* [使用](https://github.com/bmfe/eros-template/wiki/widget-使用)
+* [拓展](https://github.com/bmfe/eros-template/wiki/widget-拓展)
+* [总览](https://github.com/bmfe/eros-template/wiki/widget-总览)
+* [$storage](https://github.com/bmfe/eros-template/wiki/$storage)
+* [$navigator](https://github.com/bmfe/eros-template/wiki/$navigator)
+* [$share](https://github.com/bmfe/eros-template/wiki/$share)
+* [$tools](https://github.com/bmfe/eros-template/wiki/$tools)
+* [$router](https://github.com/bmfe/eros-template/wiki/$router)
+* [$axios](https://github.com/bmfe/eros-template/wiki/$axios)
+* [$event](https://github.com/bmfe/eros-template/wiki/$event)
+* [$notice](https://github.com/bmfe/eros-template/wiki/$notice)
+* [$image](https://github.com/bmfe/eros-template/wiki/$image)
+* [$geo](https://github.com/bmfe/eros-template/wiki/$geo)
+* [$camera](https://github.com/bmfe/eros-template/wiki/$camera)
+* [$pay](https://github.com/bmfe/eros-template/wiki/$pay)
+* [$font](https://github.com/bmfe/eros-template/wiki/$font)
 
 ## 迁移指南
 
