@@ -9,6 +9,24 @@
 * [业务开发](https://github.com/bmfe/eros-template/wiki/%E4%B8%9A%E5%8A%A1%E5%BC%80%E5%8F%91)
 * [发布更新](https://github.com/bmfe/eros-template/wiki/%E5%8F%91%E5%B8%83%E6%9B%B4%E6%96%B0)
 
+## widget
+* [使用]
+* [拓展]
+* [总览]
+* [$storage]
+* [$navigator]
+* [$share]
+* [$tools]
+* [$router]
+* [$axios]
+* [$event]
+* [$notice]
+* [$image]
+* [$geo]
+* [$camera]
+* [$pay]
+* [$font]
+
 ## 迁移指南
 
 * [2.0](https://github.com/bmfe/eros-template#imgrate)
