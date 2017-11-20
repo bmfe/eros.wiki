@@ -1,3 +1,5 @@
+## 文档主页
+* [eros](https://github.com/bmfe/eros-template/wiki/eros)
 ## 快速入门
 
 * [环境搭建](https://github.com/bmfe/eros-template/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
