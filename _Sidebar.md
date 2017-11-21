@@ -45,6 +45,17 @@
 * [bmPay](https://github.com/bmfe/eros-template/wiki/bmPay)
 * [bmFont](https://github.com/bmfe/eros-template/wiki/bmFont)
 
+## 属性及其拓展
+* [eros 全局属性](https://github.com/bmfe/eros-template/wiki/全局属性)
+* [加载本地资源](https://github.com/bmfe/eros-template/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E8%B5%84%E6%BA%90)
+* [input、textarea 拓展](https://github.com/bmfe/eros-template/wiki/-input-%E3%80%81-textarea--%E6%89%A9%E5%B1%95)
+* [下拉刷新（扩展Scroller、List）](https://github.com/bmfe/eros-template/wiki/%E4%B8%8B%E6%8B%89%E5%88%B7%E6%96%B0%EF%BC%88%E6%89%A9%E5%B1%95Scroller%E3%80%81List%EF%BC%89)
+
+## 组件
+* [图表组件 bmchart](https://github.com/bmfe/eros-template/wiki/%E5%9B%BE%E8%A1%A8%E7%BB%84%E4%BB%B6-bmchart)
+* [富文本 bmrichtext](https://github.com/bmfe/eros-template/wiki/%E5%AF%8C%E6%96%87%E6%9C%AC-bmrichtext)
+* [日期组件 bmcalendar](https://github.com/bmfe/eros-template/wiki/%E6%97%A5%E6%9C%9F%E7%BB%84%E4%BB%B6-bmcalendar)
+
 ## 迁移指南
 
 * [1.0 -> 2.0](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BBv2)
