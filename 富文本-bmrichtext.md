@@ -1,5 +1,3 @@
-# 富文本标签（bmrichtext）
-
 1.文本通过 `value`属性设置；
 
 2.`bmspan`可以不写字体样式，默认会继承‘bmrichtext’的字体样式；
