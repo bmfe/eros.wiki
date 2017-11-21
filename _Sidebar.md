@@ -27,6 +27,24 @@
 * [$pay](https://github.com/bmfe/eros-template/wiki/$pay)
 * [$font](https://github.com/bmfe/eros-template/wiki/$font)
 
+## module
+* [使用](https://github.com/bmfe/eros-template/wiki/module-使用)
+* [拓展](https://github.com/bmfe/eros-template/wiki/module-拓展)
+* [总览](https://github.com/bmfe/eros-template/wiki/module-总览)
+* [bmStorage](https://github.com/bmfe/eros-template/wiki/bmStorage)
+* [bmNavigator](https://github.com/bmfe/eros-template/wiki/bmNavigator)
+* [bmShare](https://github.com/bmfe/eros-template/wiki/bmShare)
+* [bmTool](https://github.com/bmfe/eros-template/wiki/bmTool)
+* [bmRouter](https://github.com/bmfe/eros-template/wiki/bmRouter)
+* [bmAxios](https://github.com/bmfe/eros-template/wiki/bmAxios)
+* [bmEvents](https://github.com/bmfe/eros-template/wiki/bmEvents)
+* [bmModal](https://github.com/bmfe/eros-template/wiki/bmModal)
+* [bmBrowserimg](https://github.com/bmfe/eros-template/wiki/bmBrowserimg)
+* [bmGeolocation](https://github.com/bmfe/eros-template/wiki/bmGeolocation)
+* [bmCamera](https://github.com/bmfe/eros-template/wiki/bmCamera)
+* [bmPay](https://github.com/bmfe/eros-template/wiki/bmPay)
+* [bmFont](https://github.com/bmfe/eros-template/wiki/bmFont)
+
 ## 迁移指南
 
 * [1.0 -> 2.0](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BBv2)
