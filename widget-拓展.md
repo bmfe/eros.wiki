@@ -8,7 +8,7 @@
 
 ![](https://img.benmu-health.com/gitbook/widgetToast.png)
 
-**toast.js **中用`vue插件`的写法来写。
+**toast.js** 中用`vue插件`的写法来写。
 
 ```js
 var modal = weex.requireModule('bmModal'),
@@ -26,28 +26,17 @@ Toast.install = (Vue, options) => {
 
 Vue.use(Toast)
 ```
-
-toast widget 已经大功告成，您只需要引入便可以使用。
-
-```js
-// pages/hello/index.js
-
-// 引入你的widget
-import 'Widget/toast'
-
-
-import Home from './index.vue'
-new Vue(Vue.util.extend({ el: '#root'}, Home))
+在 `widget/index` 导入一下
 ```
+import './toast'
+```
+toast widget 已经大功告成。
 
-**index.vue** 中便可使用。
-
+使用：
 ```js
 this.$toast({
     message: '我自己拓展的',
     duration: 200
 })
 ```
-
-**如果您想覆盖，只需要在 Vue.prototype 上覆盖我们改在上去的名称即可，如 $fetch 等等。**
 
