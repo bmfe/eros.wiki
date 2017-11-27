@@ -19,7 +19,7 @@ axios.fetch({
     url: 'http://xxx/xxx',       // 请求api,完整地址
     header: {}                   // 自定义请求头requestHeader
     data: {}                     // 请求参数
-    timeout: 30                  // 超时时间：默认30可以不传
+    timeout: 30                  // 超时时间（秒）：默认30可以不传
 }, function(resData){                        
     // resData 数据    
 })
