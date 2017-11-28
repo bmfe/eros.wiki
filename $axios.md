@@ -48,7 +48,7 @@ export const responseHandler = (options, resData, resolve, reject) => {
 
 ```
 
-**发送请求 **`$fetch(info)`
+**发送请求**`$fetch(info)`
 
 示例：
 
