@@ -64,6 +64,7 @@
 * [环境相关](https://github.com/bmfe/eros-template/wiki/环境相关)
 * [开发相关](https://github.com/bmfe/eros-template/wiki/开发相关)
 * [调试相关](https://github.com/bmfe/eros-template/wiki/%E8%B0%83%E8%AF%95%E7%9B%B8%E5%85%B3)
+* [iOS相关](https://github.com/bmfe/eros-template/wiki/iOS%E7%9B%B8%E5%85%B3)
 
 ## Information
 
