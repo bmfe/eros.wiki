@@ -1,6 +1,6 @@
 ### bmPay
 
-> 目前只集成了微信支付，记得在 config.json 中配置好 appId 及 appSecret
+> 目前只集成了微信支付，记得在 eros.native.json 中配置好 appId 及 appSecret
 
 **引用方式**
 
