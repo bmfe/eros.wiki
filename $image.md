@@ -4,7 +4,7 @@
 
 > 上传图片。
 
-**请先配置项目根目录下 config.json 中 url.image 图片上传的地址。**
+**请先配置项目根目录下 eros.native.json 中 url.image 图片上传的地址。**
 
 示例：
 
