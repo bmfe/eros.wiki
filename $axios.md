@@ -8,7 +8,7 @@
 >
 > 1.responseHandler 需要自己根据后台返回数据格式重新写逻辑
 >
-> 2.AJAX\_MAP 配置的别名不需要填写协议和域名部分即在config.json 中填写的 request\(url\): `http://test.weex-eros.com`
+> 2.AJAX\_MAP 配置的别名不需要填写协议和域名部分即在 eros.native.json 中填写的 request\(url\): `http://test.weex-eros.com`
 >
 > 这部分会自动拼接，在示例代码的最下面；
 
