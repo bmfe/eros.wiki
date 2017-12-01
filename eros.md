@@ -1,6 +1,8 @@
 ### 介绍
 eros 是基于 [weex](https://weex-project.io/cn/) 封装面向前端的 vue 写法的解决方案，由于 app 开发的特殊性，eros 则更偏重关心于整个 app 项目。
 
+欢迎大家的 Pull requests 和 Issues，顺便留个 star 
+
 #### 优势：
 * eros 对 weex 官方进行二次封装，能及时跟进 weex 的新特性，
 * eros-cli 支持生成开发模板，更新平台相关依赖，打包等，在熟悉了 eros 之后，对于中小型 app 应用能进行快速迭代。
