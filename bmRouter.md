@@ -57,6 +57,7 @@ router.back({
 // 示例
 router.callPhone({
     phone: '110'        // 电话号码
+    nowCall: 1 // 是否 立刻拨打电话 1 : 不弹出dialog 0:弹出
 })
 ```
 
