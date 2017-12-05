@@ -19,7 +19,7 @@ storage.setData('key','内容'，function(resData){
 })
 
 // 同步方法：setDataSync(key,data)
-var resData = storage.setData('key','内容')
+var resData = storage.setDataSync('key','内容')
 ```
 
 * 取数据：
@@ -31,7 +31,7 @@ storage.getData('key',function(resData){
 })
 
 // 同步方法：getDataSync(key)
-var resData = storage.getData('key')
+var resData = storage.getDataSync('key')
 ```
 
 * 删除一条数据：
