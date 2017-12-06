@@ -1,6 +1,8 @@
-### $router（路由）
+## $router（路由）
 
-#### **config/pages.js 路由配置**
+### **config/pages.js **
+
+路由配置
 
 我们在pages.js中配置页面对应js的别名，和导航条显示文案。
 
@@ -30,9 +32,8 @@ Api：
 * **url（String）**：页面相对 js 地址，从 pages/ 下写即可。
 * **title（String）**：页面导航显示文案，默认不传或为空则自动隐藏导航条。
 
----
 
-#### $router API：
+### $router API：
 
 * **$router.open**：跳转到一个页面。
 * **$router.back**：返回到之前打开的某个页面。
@@ -43,7 +44,11 @@ Api：
 * **$router.toMap**：跳转高德地图。
 * **$router.toCallPhone**：跳转拨打电话页面。
 
-#### _**$router.open：**_**跳转到一个页面**。
+---
+
+### $router.open
+
+跳转到一个页面。
 
 示例：
 
@@ -74,7 +79,9 @@ Api：
 
 * **isRunBackCallback（Boolean）**：是否触发页面返回时的回调，默认触发。
 
-#### _**$router.back：返回之前的路由页面。**_
+### **$router.back**
+
+返回之前的路由页面。
 
 示例：
 
@@ -100,7 +107,9 @@ Api：
 
 > 注：如果`ios`端是用`PRESENT`打开的页面，返回这个页面也需要传`PRESENT`，如果你在打开一个`PRESENT`页面之后又打开了几个`PUSH`类型的页面，传入`PRESENT`会把这些页面都出栈。
 
-#### _**$router.getParams 获取传递的参数。**_
+### $router.getParams 
+
+获取传递的参数。
 
 示例：
 
@@ -112,7 +121,9 @@ this.$router.getParams().then(resData => {
 
 resData.data 是你在上一个页面中调用 $router.open 跳转传递的 params 参数。
 
-#### _**$router.refresh**_** **_重新加载并渲染当前 js ，并重新走生命周期。_
+### $router.refresh
+
+重新加载并渲染当前 js ，并重新走生命周期。
 
 示例：
 
@@ -120,7 +131,9 @@ resData.data 是你在上一个页面中调用 $router.open 跳转传递的 para
 this.$router.refresh()
 ```
 
-#### _**$router.refresh**_** **_重新加载并渲染当前 js ，并重新走生命周期。_
+### $router.refresh 
+
+重新加载并渲染当前 js ，并重新走生命周期。
 
 示例：
 
@@ -128,7 +141,9 @@ this.$router.refresh()
 this.$router.refresh()
 ```
 
-#### _**$router.setBackParams 设置返回页面的参数。**_
+### $router.setBackParams 
+
+设置返回页面的参数。
 
 示例：
 
@@ -147,7 +162,9 @@ export default {
 }
 ```
 
-#### _**$router.toMap 跳转地图页面。**_
+### $router.toMap 
+
+跳转地图页面。
 
 示例：
 
@@ -174,7 +191,9 @@ Api：
   * **longitude（String）**：目的地经度。
   * **latitude（String）**：目的地纬度。
 
-#### _**$router.toCallPhone 跳转拨打电话页面。**_
+### $router.toCallPhone
+
+跳转拨打电话页面。
 
 示例：
 
