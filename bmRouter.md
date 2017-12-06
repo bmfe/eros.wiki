@@ -100,6 +100,11 @@ router.toWebView({
 // 示例
 router.refresh()
 ```
+* 关闭当前Weex页面 `finish`
 
+```js
+// 示例
+router.finish()
+```
 
 
