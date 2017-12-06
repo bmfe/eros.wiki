@@ -98,6 +98,8 @@ Api：
 
 * **callback（Function）**：页面返回时的回调。
 
+> 注：如果`ios`端是用`PRESENT`打开的页面，返回这个页面也需要传`PRESENT`，如果你在打开一个`PRESENT`页面之后又打开了几个`PUSH`类型的页面，传入`PRESENT`会把这些页面都出栈。
+
 #### _**$router.getParams 获取传递的参数。**_
 
 示例：
