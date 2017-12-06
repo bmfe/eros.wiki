@@ -1,6 +1,6 @@
 ## $router（路由）
 
-### **config/pages.js **
+### config/pages.js
 
 路由配置
 
