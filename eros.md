@@ -37,7 +37,7 @@ eros 会尽全力弥补不足。
 
 ### 工作原理
 
-![工作原理](https://gitee.com/uploads/images/2017/1026/154734_0a730bcf_1595985.png "原理.png")
+![工作原理](http://on-img.com/chart_image/59c5d743e4b0d34a18d69580.png)
 
 ### 前期准备
 
