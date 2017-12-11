@@ -38,6 +38,7 @@ eros 会尽全力弥补不足。
 ### 工作原理
 
 ![工作原理](http://on-img.com/chart_image/59c5d743e4b0d34a18d69580.png)
+[大图地址](http://on-img.com/chart_image/59c5d743e4b0d34a18d69580.png)
 
 ### 前期准备
 
