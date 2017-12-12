@@ -18,8 +18,9 @@ this.$navigator.setNavigationInfo({
     console.log("您点击了导航条中间区域。")
 })
 ```
+> Android 版本在4.4 以上的小米、魅族可以设置statusBarStyle 状态栏文字颜色，其他安卓手机必须在6.0以上才会生效！
 
-#### setLeftItem** ** {#storageset}
+#### setLeftItem
 
 > 设置导航条左侧区域相关属性和方法。
 
@@ -38,7 +39,7 @@ this.$navigator.setLeftItem({
 })
 ```
 
-#### setRightItem** ** {#storageget}
+#### setRightItem
 
 > 设置导航条右侧区域相关属性和方法。
 
