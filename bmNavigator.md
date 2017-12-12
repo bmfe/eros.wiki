@@ -30,7 +30,7 @@ navigator.setLeftItem({
 * 设置导航栏中间的按钮：`setCenterItem(info,callback)`  调用方式与上面一致
 
 * 设置其他信息：`setNavigationInfo(info,callback)`  
-  Android 版本在4.4 以上的小米、魅族可以设置`statusBarStyle` 状态栏文字颜色，其他安卓手机必须再6.0以上才会生效！
+  Android 版本在4.4 以上的小米、魅族可以设置`statusBarStyle` 状态栏文字颜色，其他安卓手机必须在6.0以上才会生效！
 
 ```js
 navigator.setNavigationInfo({
