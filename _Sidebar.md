@@ -9,6 +9,9 @@
 * [业务开发](https://github.com/bmfe/eros-template/wiki/%E4%B8%9A%E5%8A%A1%E5%BC%80%E5%8F%91)
 * [发布更新](https://github.com/bmfe/eros-template/wiki/%E5%8F%91%E5%B8%83%E6%9B%B4%E6%96%B0)
 
+## 生命周期
+* [说明](https://github.com/bmfe/eros-template/wiki/%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F) 
+
 ## widget
 * [使用](https://github.com/bmfe/eros-template/wiki/widget-使用)
 * [拓展](https://github.com/bmfe/eros-template/wiki/widget-拓展)
