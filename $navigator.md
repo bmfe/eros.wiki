@@ -4,7 +4,7 @@
 
 #### setNavigationInfo
 
-> 设置导航条相关信息。
+设置导航条相关信息。
 
 示例：
 
@@ -22,7 +22,7 @@ this.$navigator.setNavigationInfo({
 
 #### setLeftItem
 
-> 设置导航条左侧区域相关属性和方法。
+设置导航条左侧区域相关属性和方法。
 
 示例：
 
@@ -41,7 +41,7 @@ this.$navigator.setLeftItem({
 
 #### setRightItem
 
-> 设置导航条右侧区域相关属性和方法。
+设置导航条右侧区域相关属性和方法。
 
 示例：
 
@@ -60,7 +60,7 @@ this.$navigator.setRightItem({
 
 #### setCenterItem
 
-> 设置导航条中间区域相关属性和方法。
+设置导航条中间区域相关属性和方法。
 
 示例：
 
