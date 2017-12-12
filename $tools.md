@@ -1,4 +1,4 @@
-### tools（工具相关）
+### List
 
 * **resignKeyboard** 收起键盘。
 
@@ -8,9 +8,9 @@
 
 * **copyString** 复制内容到剪切板。
 
-#### resignKeyboard** ** {#storageset}
+### resignKeyboard
 
-> 收起键盘。
+收起键盘。
 
 示例：
 
@@ -20,9 +20,9 @@ this.$tools.resignKeyboard().then(resData => {
 }, error => {})
 ```
 
-#### **isInstallWXApp ** {#storageget}
+### isInstallWXApp
 
-> 是否安装微信。
+是否安装微信。
 
 示例：
 
@@ -32,9 +32,9 @@ this.$tools.isInstallWXApp().then(resData => {
 }, error => {})
 ```
 
-#### getCid {#storagedelete}
+### getCid
 
-> 获取cid 个推的app标识。
+获取cid 个推的app标识。
 
 示例：
 
@@ -44,9 +44,9 @@ this.$tools.getCid().then(resData => {
 }, error => {})
 ```
 
-#### copyString
+### copyString
 
-> 复制内容到剪切板。
+复制内容到剪切板。
 
 示例：
 
