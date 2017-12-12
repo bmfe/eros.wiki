@@ -20,7 +20,6 @@ Weex 自带的`<refresh>` 组件使用起来不是很好用，效果也差强人
 <template>
     <div class="wrap">
         <!--  头部  -->
-        <layout-header></layout-header>
         <list ref="list" :showRefresh="true" @refresh="onrefresh">
             ...
             ...
