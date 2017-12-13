@@ -386,6 +386,17 @@ app 发布有两种情况：
 * 当 platforms ios/android 目录下的代码发生变动（包括 eros install 平台的依赖）的时候，我们是需要重新发布到市场上重新走审核逻辑的，用户需要重新去市场上面下载。
 * 而当项目中的业务逻辑发生变动，如新增页面，修改当前页面逻辑等，最终导致 JS Bundle 发生变化，便可以使用增量发布，每次 app 启动会自动检测更新，下载 JS Bundle 中发生变动的部分，用户重启即生效。
 
+同时 eros-cli 也支持生成全量包和生成增量包：
+
+生成全量包：
+```
+$ eros build
+```
+生成增量包：
+```
+$ eros build -d
+```
+
 目前增量发布的搭建还是比较麻烦，当开发者开发完 app 之后可以参考 [eros-publish](https://github.com/bmfe/eros-publish) 来搭建增量发布的服务，有经验的同学也可以在发布机上部署 [eros-cli](https://github.com/bmfe/eros-cli)，来自行编写发布系统。
 
 就如已有 eros 开发者基于 `eros-publish` 编写了的自己增量发布系统 [lygtq-eros-publish](https://github.com/hodgevk/lygtq-eros-publish)，并开源。
