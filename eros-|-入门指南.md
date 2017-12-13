@@ -17,7 +17,7 @@ weex 原理图中分为了 Server 和 Client 两部分。
 
 而浏览器端运行的 `es5` 代码是无法直接运行在客户端的（如浏览器有 BOM，DOM，客户端是没有的），所以在通过 weex 来开发客户端有很多限制的。
 
-在编译客户端静态资源文件的时候，是通过 `weex-loader` 来加载这些经过限制语法编写的 weex file，最终编译成为能让客户端读懂的 **JS 文件**，也就是 **JS Bunle**。
+在编译客户端静态资源文件的时候，是通过 `weex-loader` 来加载这些经过限制语法编写的 weex file，最终编译成为能让客户端读懂的 **JS 文件**，也就是 **JS Bundle**。
 
 有兴趣的同学可以深入了解这部分内容。[深入Weex中的transformer实现原理](http://www.jianshu.com/p/109fdece22d2)
 
