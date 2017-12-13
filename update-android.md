@@ -1,10 +1,10 @@
-#2.0.5
-1、图片上传增加传递head 参数 默认为null
-2、修改loading 实现，并做了微小修改
+# 2.0.5
+1. 图片上传增加传递head 参数 默认为null
+2. 修改loading 实现，并做了微小修改
 
-#2.0.4
-1、修改 EventFetch patch 方法
-2、修改 pages.zip 改成 bundle.zip
+# 2.0.4
+1. 修改 EventFetch patch 方法
+2. 修改 pages.zip 改成 bundle.zip
 
 # 2.0.3
 1. 增加第一个页面的 物理返回按钮监听抛出事件'homeBack'
