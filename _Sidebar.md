@@ -1,6 +1,6 @@
 ## 文档主页
 * [eros 介绍](https://github.com/bmfe/eros-template/wiki/eros)
-* [eros 入门](https://github.com/bmfe/eros-template/wiki/door)
+* [eros 入门](https://github.com/bmfe/eros-template/wiki/eros-%7C-%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
 ## 快速入门
 
