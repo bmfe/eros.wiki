@@ -74,6 +74,6 @@
 ## 更新日志
 
 * [android](https://github.com/bmfe/eros-template/wiki/update-android)
-* [ios]()
-* [cli]()
+* [ios](https://github.com/bmfe/eros-template/wiki/update-ios)
+* [cli](https://github.com/bmfe/eros-template/wiki/update-cli)
 * [other]()
