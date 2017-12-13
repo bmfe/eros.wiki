@@ -3,6 +3,8 @@
 
 学习 weex 或者 [eros](https://github.com/bmfe/eros-template/wiki/eros) 之前，请您一定要熟练使用 vue2 进行开发。
 
+[vue 官方文档](https://cn.vuejs.org/v2/guide/)
+
 ## eros 是怎么来的
 我们需要先从 weex 说起 ，我们直接看原理图：
 ![weex原理](http://upload.ouliu.net/i/20171212234224psphf.jpeg)
@@ -30,6 +32,8 @@ weex 原理图中分为了 Server 和 Client 两部分。
 **client** 对于前端来说肯定是越了解会更好，不了解也没关系，但 weex 有个功能是很重要的，那就是 weex 搭建起了一条 JS Bridge，通过客户端自定义 **module** 和 **component**，让前端与客户端有了交互能力。
 
 而自定义 **module** 和 **component** 需要一定的客户端开发知识，让很多前端开发的同学，望而却步，又因为官方的环境搭建，脚手架打包等目前还存在一些问题，把很多想学习 weex 的同学拦在了外面，所以 eros 因应而生。
+
+[weex 官方文档](http://weex.apache.org/cn/guide/)
 
 ## eros 介绍
 eros 是基于 weex 封装面向前端的 vue 写法的解决方案，由于 app 开发的特殊性，eros 则更偏重关心于整个 app 项目，当熟练使用了 eros 之后，您能快速通过 vue 暴露出来的方法快速构建原生 app 应用。
@@ -372,7 +376,7 @@ export default {
 * [eros 模板地址](https://github.com/bmfe/eros-template)
 * [eros 文档地址](https://github.com/bmfe/eros-template/wiki/eros)
 
-eros 还有 demo 是根据网易严选 demo 进行改编的，开发的同学也可以进行参考：
+eros 还有 demo 是根据网易严选 demo 进行改编的（感谢 [zwwill](https://github.com/zwwill) 的开源和指导），开发者也可以进行参考：
 
 * [eros 网易严选 demo](https://github.com/bmfe/eros-yanxuan-demo-v2)
 * [weex-book](https://github.com/wennjie/weex-book)
@@ -399,7 +403,7 @@ $ eros build -d
 
 目前增量发布的搭建还是比较麻烦，当开发者开发完 app 之后可以参考 [eros-publish](https://github.com/bmfe/eros-publish) 来搭建增量发布的服务，有经验的同学也可以在发布机上部署 [eros-cli](https://github.com/bmfe/eros-cli)，来自行编写发布系统。
 
-就如已有 eros 开发者基于 `eros-publish` 编写了的自己增量发布系统 [lygtq-eros-publish](https://github.com/hodgevk/lygtq-eros-publish)，并开源。
+就如已有 eros 开发者基于 `eros-publish` 编写了的自己增量发布系统 [lygtq-eros-publish](https://github.com/hodgevk/lygtq-eros-publish)，并开源，非常感谢 [hodgevk](https://github.com/hodgevk) 的贡献。
 
 ### 总结
-就如官方文档中所说，在熟悉了 eros 之后可以快速开发中小型 app 应用，但 eros 还有很多的不足，需要更多的人加入进来完善他，最终只是想给 vue 开发者们另一个舞台。
+就如官方文档中所说，在熟悉了 eros 之后可以快速开发中小型 app 应用，但 eros 还有很多的不足，需要更多的人加入进来完善他，最终是想给 vue 开发者们另一个舞台。
