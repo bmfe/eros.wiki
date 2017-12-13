@@ -242,7 +242,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 3. 在 pages 目录下新建一个 `Hello.vue` 文件。
 ![Hello.vue](http://upload.ouliu.net/i/20171213143653v844z.jpeg)
 文件中写一些很简单的语法：
-```
+```js
 <template>
     <div style="margin-top: 50px;">
         <text class="title">Hello，</text>
@@ -292,7 +292,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 ![首页](http://upload.ouliu.net/i/20171213151248dyqs1.jpeg)
 下面我们修改做一个页面间的跳转，试一试 Widget:
 9. 再在 `pages `目录下新建一个页面 **`Eros.vue`**
-```
+```js
 <template>
     <div style="margin-top: 50px;">
         <text class="title">Hi!</text>
@@ -323,7 +323,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 ],
 ```
 11. 注册路由，修改 **`js/config/pages.js`**，清空 demo 中现有的配置:
-```
+```js
 export default {
     'Eros': {
         title: 'Eros',
@@ -333,7 +333,7 @@ export default {
 ```
 这里的 url 是填写 dist 目录中打包出来 JS Bundle 的相对路径（现在并没有这个 JS Bundle，需要重启开发服务读取配置才会有），注意因为是 JS Bundle 所以以 .js 为结尾。
 12. 重启 eros dev，刷新一下，并无任何变化，这时候还无法跳转到新建的页面，因为只是配置了路由，并未触发跳转方法，我们需要修改下 **`Hello.vue`**:
-```
+```js
 <template>
     <div style="margin-top: 50px;">
         <text class="title">Hello，</text>
