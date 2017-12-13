@@ -1,5 +1,3 @@
-# eros | 入门指南
-
 与其一堆原理，倒不如先直接介绍他到底是能干什么的：
 > [eros](https://github.com/bmfe/eros-template/wiki/eros) 是**基于 weex 的**，他可以让前端同学通过 **vue 的语法和 api** 来写出 **iOS/Android 原生应用**。
 
