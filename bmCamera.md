@@ -28,6 +28,7 @@ camera.uploadImage({
     imageWidth: 1000,            // 图片宽度（根据宽度按比例裁剪）可以不传默认为 800px
     allowCrop,                   // 是否允许编辑（只有当 maxCount == 1时 此参数才会生效）
     params: {}		         // 上传图片附加参数可为空
+    header: {}		         // 上传图片附加请求头可为空
 },function(resData){          
     //  图片由客户端上传至图片服务器,上传完毕后通过回调方法将url传给js  
     //  resData 
