@@ -50,6 +50,9 @@
 * [bmPay](https://github.com/bmfe/eros-template/wiki/bmPay)
 * [bmFont](https://github.com/bmfe/eros-template/wiki/bmFont)
 
+## Android开发
+* [Android二次开发](https://github.com/bmfe/eros-template/wiki/androiddev)
+
 ## 属性及其拓展
 * [eros 全局属性](https://github.com/bmfe/eros-template/wiki/全局属性)
 * [加载本地资源](https://github.com/bmfe/eros-template/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E8%B5%84%E6%BA%90)
