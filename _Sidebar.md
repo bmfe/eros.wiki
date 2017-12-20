@@ -79,4 +79,4 @@
 * [android](https://github.com/bmfe/eros-template/wiki/update-android)
 * [ios](https://github.com/bmfe/eros-template/wiki/update-ios)
 * [cli](https://github.com/bmfe/eros-template/wiki/update-cli)
-* [other]()
+* [template](https://github.com/bmfe/eros-template/wiki/update-template)

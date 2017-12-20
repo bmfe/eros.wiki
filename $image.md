@@ -10,6 +10,7 @@
 
 ```js
 this.$image.upload({
+    url: '',                     // 自定义图片上传地址，默认上传地址是 eros.native.js 中的 image 地址
     maxCount: 9,                 // 一次最多可选择图片数量 最大支持9张 默认是1
     imageWidth: 1000,            // 图片宽度（根据宽度按比例裁剪）可以不传默认为 800px
     allowCrop: true,             // 是否允许编辑（只有当 maxCount == 1时 此参数才会生效） 默认是false
