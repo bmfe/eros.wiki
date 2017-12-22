@@ -4,7 +4,7 @@
 
 ##### 1.升级Podfile文件
 
-- Podfile：`eros update /platforms/ios/WeexEros/WeexEros/Podfile`
+- Podfile：`eros update`，path 填写 `/platforms/ios/WeexEros/Podfile`。
 
 
 ##### 2.升级完后需要再次执行 `eros install --ios`
