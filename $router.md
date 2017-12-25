@@ -66,7 +66,7 @@ Api：
   * `PUSH`右侧打开。
   * `PRESENT`底部弹出。
 * **params（Object）**：需要传递的参数。
-* **canBack（Boolean）**：目标页面是否可以返回起始页面。
+* **canBack（Boolean）**：目标页面是否可以返回。
 * **navShow（Boolean）**：是否显示导航条。
 * **navTitle（String）**：导航条文案。
 * **statusBarStyle（String）**：状态栏\(电量，信号\)样式。
@@ -77,7 +77,7 @@ Api：
 
 * **backCallback（Function）**：页面返回时的回调。
 
-* **isRunBackCallback（Boolean）**：是否触发页面返回时的回调，默认触发。
+* **isRunBackCallback（Boolean）**：是否触发页面返回时的回调并禁用返回，默认触发。
 
 ### **$router.back**
 
