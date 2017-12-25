@@ -28,10 +28,12 @@ $ eros install --android   // 这里不要使用sudo 权限，否则项目可能
   远端页面在Android 项目 app/assets目录下 eros.native.json 文件里配置。
 
 ```
-    "request": "http://127.0.0.1:52077",
-    "jsServer": "http://127.0.0.1:8899",   
+   "url": {
+    "request": "http://app.weex-eros.com",
+    "jsServer": "http://app.weex-eros.com",
     "image": "https://lev-inf.benmu-health.com/test/xxx",
     "bundleUpdate": "http://localhosts:3001/app/check"
+  }
 ```
 
 
