@@ -5,8 +5,6 @@
 ```
 $ eros init
 ```
-  <bar/>  </br>
-
 更新Android 所需要的依赖库
 ```
 $ cd eros-demo  //进入您刚刚初始化的目录 （此处以 eros-demo 为例）
