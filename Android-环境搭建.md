@@ -5,7 +5,7 @@
 ```
 $ eros init
 ```
-</br>
+  <bar/>  </br>
 
 更新Android 所需要的依赖库
 ```
