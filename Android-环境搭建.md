@@ -21,6 +21,7 @@ $ eros install --android   // 这里不要使用sudo 权限，否则项目可能
 ![](https://img.benmu-health.com/gitbook/1505963624252.jpg)
 3.待项目构建完成，点击AndroidStudio上方工具栏的**Run**，即可运行项目。![](https://img.benmu-health.com/gitbook/1505963683163.jpg)
 
+> 可能您第一次构建的时间太长您也可以尝试[解决Android Studio第一次导入项目太慢](https://www.jianshu.com/p/ba8189146a6b)。实在不行就请耐心等待Android Studio 自己构建完成吧
 > 如果您并不能成功的运行起来您可以尝试去后面看看常见问题。
 
 ### 如果您已可以看见页面了，其实它是一些本地的页面，如果你想尝试连接远端页面。
