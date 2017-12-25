@@ -14,12 +14,13 @@ $ eros install --android  // 如果您没有权限 可能需要在前面 加上 
 ```
 > 如果您看见  依赖库更新完成  则证明您已经安装好了依赖。
   
-1.点击AndroidStudio上方的**File---&gt;New---&gt;Import Project。**
+好了依赖已经安装完成下面开始导入项目：
+*1.点击AndroidStudio上方的**File---&gt;New---&gt;Import Project。**
 
 ![](https://img.benmu-health.com/gitbook/1505963461481.jpg)
-    2.找到eros在你本地的地址，选择**platforms/android/WeexFrameworkWrapper**,点击**OK。**
+*2.找到eros在你本地的地址，选择**platforms/android/WeexFrameworkWrapper**,点击**OK。**
 
 ![](https://img.benmu-health.com/gitbook/1505963624252.jpg)
-    3.待项目构建完成，点击AndroidStudio上方工具栏的**Run**，即可运行项目。![](https://img.benmu-health.com/gitbook/1505963683163.jpg)
+*3.待项目构建完成，点击AndroidStudio上方工具栏的**Run**，即可运行项目。![](https://img.benmu-health.com/gitbook/1505963683163.jpg)
 
 
