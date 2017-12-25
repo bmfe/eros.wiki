@@ -61,6 +61,7 @@
 
 ## Android开发
 * [Android二次开发](https://github.com/bmfe/eros-template/wiki/androiddev)
+* [Android二次开发](https://github.com/bmfe/eros-template/wiki/androidenvironment)
 
 ## 迁移指南
 
