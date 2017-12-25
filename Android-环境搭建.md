@@ -8,7 +8,7 @@ $ eros init
 更新Android 所需要的依赖库
 ```
 $ cd eros-demo             //进入您刚刚初始化的目录 （此处以 eros-demo 为例）
-$ eros install --android   // 如果您没有权限 可能需要在前面 加上 sudo   
+$ eros install --android   // 这里不要使用sudo 权限，否则项目可能无法运行  
 ```
 > 如果您看见  依赖库更新完成  则证明您已经安装好了依赖。
   
@@ -23,6 +23,10 @@ $ eros install --android   // 如果您没有权限 可能需要在前面 加上
 
 > 如果您并不能成功的运行起来您可以尝试去后面看看常见问题。
 
+### 如果您已经跑起来Demo 并且可以看见页面了，其实它一些本地的页面，如果你想尝试连接远端页面。
+1、点击手机上的调试按钮->调试页面->拦截器开关 下面的CheckBox 对勾关咯就可以连接远端页面，
+
+
 
 
 ### 常见问题
@@ -33,6 +37,6 @@ Add Google Maven repository and sync project
 Show in File
 Show in Project Structure dialog 
 ```
-
+答： 这时候您可以直接点击 Add Google Maven repository and sync project 等待编译完成即可
 
 
