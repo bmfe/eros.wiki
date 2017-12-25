@@ -23,9 +23,16 @@ $ eros install --android   // 这里不要使用sudo 权限，否则项目可能
 
 > 如果您并不能成功的运行起来您可以尝试去后面看看常见问题。
 
-### 如果您已经跑起来Demo 并且可以看见页面了，其实它一些本地的页面，如果你想尝试连接远端页面。
+### 如果您已可以看见页面了，其实它是一些本地的页面，如果你想尝试连接远端页面。
 1、点击手机上的调试按钮->调试页面->拦截器开关 下面的CheckBox 对勾关咯就可以连接远端页面，
+  远端页面在Android 项目 app/assets目录下 eros.native.json 文件里配置。
 
+```
+    "request": "http://127.0.0.1:52077",
+    "jsServer": "http://127.0.0.1:8899",   
+    "image": "https://lev-inf.benmu-health.com/test/xxx",
+    "bundleUpdate": "http://localhosts:3001/app/check"
+```
 
 
 
