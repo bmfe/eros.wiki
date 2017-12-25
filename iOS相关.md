@@ -48,8 +48,8 @@ A:
 ## Q:升级工程文件
 
 > 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；
-
-- Podfile：`eros update /platforms/ios/WeexEros/WeexEros/Podfile`
+- Info：`eros update /platforms/ios/WeexEros/WeexEros/Info.plist`
+- Podfile：`eros update /platforms/ios/WeexEros/Podfile`
 - AppDelegate.m: `eros update /platforms/ios/WeexEros/WeexEros/AppDelegate.m`
 
 升级完后需要再次执行 `eros install --ios`
