@@ -28,7 +28,7 @@ $ eros install --android   // 如果您没有权限 可能需要在前面 加上
 ### 常见问题
 1、可能您Import Project 之后会发现
 `
-Failed to resolve: com.android.support:appcompat-v7:25.3.1
+Failed to resolve: com.android.support:appcompat-v7:25.3.1   我 
 Add Google Maven repository and sync project 
 Show in File
 Show in Project Structure dialog 
