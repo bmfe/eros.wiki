@@ -24,7 +24,7 @@ this.$event.emit('AeventName')
 
 > **mediator/index.js 会在 app 启动的时候，作为第一个 js bundle 被执行，并且常驻内存，可以在bus上绑定事件，保存数据和状态，可以做类似 sessionStore 或者 Vuex的功能，当然这些数据，状态和事件都会随着app关闭而销毁，如果需要本地持久化存储，就搭配着 this.$storage 来使用即可。（因为常驻内存，请不要在这里面进行过量存储，时不时看下你的内存使用状态）**
 
-#### on** **
+#### on
 
 > 注册事件，可被响应多次。
 
@@ -36,7 +36,7 @@ this.$event.on('eventName',(params) => {
 });
 ```
 
-#### once** **
+#### once
 
 > 注册事件，只响应一次。
 
@@ -48,7 +48,7 @@ this.$event.once('eventName',(params) => {
 });
 ```
 
-#### emit** **
+#### emit
 
 > 触发事件。
 
@@ -58,7 +58,7 @@ this.$event.once('eventName',(params) => {
 this.$event.emit('eventName',params)
 ```
 
-#### off** **
+#### off
 
 > 解绑事件。
 
@@ -70,7 +70,7 @@ this.$event.off('eventName',(result) => {
 });
 ```
 
-#### offall** **
+#### offall
 
 > 解绑全部事件。
 
