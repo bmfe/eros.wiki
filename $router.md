@@ -42,8 +42,6 @@ Api：
 * **$router.setBackParams**：为返回的页面传递参数。
 * **$router.toWebView**：跳转一个webView页面。
 * **$router.toMap**：跳转高德地图。
-* **$router.toCallPhone**：跳转拨打电话页面。
-
 ---
 
 ### $router.open
