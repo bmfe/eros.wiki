@@ -13,7 +13,7 @@ var bmCommunication = weex.requireModule('bmCommunication')
 
 * 打电话 `call('phoneNumber')`
 
-  ```js
+```js
 // 示例
 bmCommunication.call('110')
 ```
@@ -24,7 +24,7 @@ bmCommunication.call('110')
  content: 短信内容 <br>
  callback: 回调方法 
 
-  ```js
+```js
 // 示例 
 bmCommunication.sms(['18601949015','10086'],'短信内容',data=> {
    		console.log(data);
@@ -33,7 +33,7 @@ bmCommunication.sms(['18601949015','10086'],'短信内容',data=> {
 <br>
 * 打开通讯录获取联系人信息 `contacts(callback)`
 
-  ```js
+```js
 // 示例
 bmCommunication.contacts(data=> {
        console.log(data);
