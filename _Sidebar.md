@@ -54,6 +54,7 @@
 * [bmPay](https://github.com/bmfe/eros-template/wiki/bmPay)
 * [bmFont](https://github.com/bmfe/eros-template/wiki/bmFont)
 * [bmAuth](https://github.com/bmfe/eros-template/wiki/bmAuth)
+* [bmCommunication](https://github.com/bmfe/eros-template/wiki/bmCommunication)
 
 ## 组件
 * [图表组件 bmchart](https://github.com/bmfe/eros-template/wiki/%E5%9B%BE%E8%A1%A8%E7%BB%84%E4%BB%B6-bmchart)
