@@ -66,6 +66,7 @@
 
 ## iOS开发
 * [图片相关配置](https://github.com/bmfe/eros-template/wiki/%E5%9B%BE%E7%89%87%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
+* [App名称、版本号设置](https://github.com/bmfe/eros-template/wiki/AppName%EF%BC%8CVersion%E8%AE%BE%E7%BD%AE)
 
 ## 迁移指南
 
