@@ -41,7 +41,7 @@ bmCommunication.sms(['18601949015','10086'],'短信内容',data=> {
 // 示例
 bmCommunication.contacts(data=> {
        console.log(data);
-       // {"status":0,"data":{"name":"啊龙","phone":"13331100308"},"errorMsg":""}
+       // {"status":0,"data":{"name":"啊","phone":"10086"},"errorMsg":""}
 });
 ```
 
