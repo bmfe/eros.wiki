@@ -64,6 +64,9 @@
 * [Android二次开发](https://github.com/bmfe/eros-template/wiki/androiddev)
 * [Android环境配置](https://github.com/bmfe/eros-template/wiki/Android-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 
+## iOS开发
+* [图片相关配置](https://github.com/bmfe/eros-template/wiki/%E5%9B%BE%E7%89%87%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
+
 ## 迁移指南
 
 * [1.0 -> 2.0](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BBv2)
