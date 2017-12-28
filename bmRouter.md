@@ -51,16 +51,6 @@ router.back({
 });
 ```
 
-* 拨打电话`callPhone(info)`
-
-```js
-// 示例
-router.callPhone({
-    phone: '110'        // 电话号码
-    nowCall: 1 // 是否 立刻拨打电话 1 : 不弹出dialog 0:弹出
-})
-```
-
 * 跳转地图页面（目前页面为原生实现的）`toMap(info)`
 
 ```js
