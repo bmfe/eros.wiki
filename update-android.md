@@ -32,7 +32,7 @@
 6. 集成bmGeo模块
 
 # 2.0.6（2017-12-29）
-1.统一支持库的依赖版本
+1. 统一支持库的依赖版本
 2. config.eros 中加入jsVersion deviceId navBarHeight 环境参数
 3. bmRouter增加openBrowser方法以打开浏览器
 4. 升级WeexSDK到0.17.0
