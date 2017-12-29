@@ -31,7 +31,7 @@
 5. iconfont加载逻辑优化
 6. 集成bmGeo模块
 
-# 2.0.6（2017-12-29）
+[升级遇到了问题？](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BB%E6%97%A5%E5%BF%97)
 1. 统一支持库的依赖版本
 2. config.eros 中加入jsVersion deviceId navBarHeight 环境参数
 3. bmRouter增加openBrowser方法以打开浏览器
