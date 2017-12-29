@@ -2,7 +2,7 @@
 版本升级需要更新工程文件，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 1. 升级WeexSDK(0.17.0)；
 2. config.eros中添加statusBarHeight、navBarHeight、touchBarHeight、jsVersion参数；
-3. 上传图片module中传入url地址（多地址上传），eros.native.js里面url.image作为默认值；
+3. [bmCamera](https://github.com/bmfe/eros-template/wiki/bmCamera) Module updateImage 方法支持自定义request header；
 4. 优化bmAxios、bmStorage Module 的回调数据格式；
 5. bmRouter Module新增openBrowser方法，使用系统浏览器打开url；
 6. eros.native.js 加密处理;
