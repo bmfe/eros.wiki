@@ -21,7 +21,7 @@ var storage = weex.requireModule('bmStorage')
 **API**
 
 * 存数据：
-
+注意：支持存 字符串 或者 json对象
 ```js
 // 异步方法：setData(key,data,callback)
 storage.setData('key','内容'，function(resData){
