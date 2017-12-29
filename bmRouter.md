@@ -67,7 +67,7 @@ router.toMap(
 )
 ```
 
-* 打开 WebView 页面 `toWebView(info)`
+* 打开 WebView(App内打开) 页面 `toWebView(info)`
 
 ```js
 // 示例
@@ -82,6 +82,13 @@ router.toWebView({
         url: params.url || ''                   // 分享跳转 url
     }
 })
+```
+
+* 使用系统浏览器打开url `openBrowser(url)`
+
+```js
+// 示例
+router.openBrowser('https://eros.com')
 ```
 
 * 重新加载当前Weex页面 `refresh`
