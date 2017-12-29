@@ -22,6 +22,11 @@ axios.fetch({
     timeout: 3000                // 超时时间（耗秒）：默认3000毫秒
 }, function(resData){                        
     // resData 数据    
+    // {
+    //    status:200,
+    //    errorMsg: '错误信息',
+    //    data: 数据
+    // }
 })
 ```
 
