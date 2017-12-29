@@ -23,7 +23,7 @@ axios.fetch({
 }, function(resData){                        
     // resData 数据    
     // {
-    //    status:200,
+    //    status:200,   // http 请求状态吗
     //    errorMsg: '错误信息',
     //    data: 数据
     // }
