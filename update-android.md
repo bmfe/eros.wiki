@@ -1,3 +1,17 @@
+[# 2.0.5](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BB%E6%97%A5%E5%BF%97)
+1. 统一支持库的依赖版本
+2. config.eros 中加入jsVersion deviceId navBarHeight 环境参数
+3. bmRouter增加openBrowser方法以打开浏览器
+4. 升级WeexSDK到0.17.0
+5. eros.native.json加密
+6. 上传图片module中传入url地址
+7. axios 统一返回格式
+8. bmStorage 去掉外面包装层
+9. 打开通讯录选择联系人电话号码和打开短信发送信息
+10. 所有除了崩溃的报错都弹窗提示
+11. 双击调试按钮刷新
+12. 解决手势冲突（sider 和 scroller相互嵌套）
+
 # 2.0.5
 1. 图片上传增加传递head 参数 默认为null
 2. 修改loading 实现，并做了微小修改
@@ -31,16 +45,4 @@
 5. iconfont加载逻辑优化
 6. 集成bmGeo模块
 
-[升级遇到了问题？](https://github.com/bmfe/eros-template/wiki/%E8%BF%81%E7%A7%BB%E6%97%A5%E5%BF%97)
-1. 统一支持库的依赖版本
-2. config.eros 中加入jsVersion deviceId navBarHeight 环境参数
-3. bmRouter增加openBrowser方法以打开浏览器
-4. 升级WeexSDK到0.17.0
-5. eros.native.json加密
-6. 上传图片module中传入url地址
-7. axios 统一返回格式
-8. bmStorage 去掉外面包装层
-9. 打开通讯录选择联系人电话号码和打开短信发送信息
-10. 所有除了崩溃的报错都弹窗提示
-11. 双击调试按钮刷新
-12. 解决手势冲突（sider 和 scroller相互嵌套）
+
