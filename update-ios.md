@@ -3,7 +3,7 @@
 1. 升级WeexSDK(0.17.0)[weex更新说明](https://weex.incubator.apache.org/cn/releasenote.html)；
 2. [config.eros](https://github.com/bmfe/eros-template/wiki/%E5%85%A8%E5%B1%80%E5%B1%9E%E6%80%A7)中添加statusBarHeight、navBarHeight、touchBarHeight、jsVersion参数；
 3. [bmCamera](https://github.com/bmfe/eros-template/wiki/bmCamera) Module updateImage 方法支持自定义request header；
-4. 优化bmAxios、bmStorage Module 的回调数据格式；
+4. 优化[bmAxios](https://github.com/bmfe/eros-template/wiki/bmAxios)、[bmStorage](https://github.com/bmfe/eros-template/wiki/bmStorage) Module 的回调数据格式；
 5. bmRouter Module新增openBrowser方法，使用系统浏览器打开url；
 6. eros.native.js 加密处理;
 7. 新增[bmCommunication](https://github.com/bmfe/eros-template/wiki/bmCommunication)Module，添加打开通讯录选择联系人方法、打开短信发送信息方法、将打电话方法移植到这里；
