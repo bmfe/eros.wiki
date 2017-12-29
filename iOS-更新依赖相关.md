@@ -1,3 +1,11 @@
+## 升级工程文件
+> 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；
+- install.sh: `eros update /platforms/ios/WeexEros/install.sh`
+- Info：`eros update /platforms/ios/WeexEros/WeexEros/Info.plist`
+- Podfile：`eros update /platforms/ios/WeexEros/Podfile`
+- AppDelegate.m: `eros update /platforms/ios/WeexEros/WeexEros/AppDelegate.m`
+升级完后需要再次执行 `eros install --ios`
+
 ## 移除ATSDK
 `Weex`默认集成了的 `ATSDK 性能监测工具`，`Eros` 中之前也集成了这个sdk，sdk中用到了私有api，会导致审核不通过，Eros 现在已经将其移除，如果你已经使用`Eros`开发了iOS app 下面是移除方法:
 
