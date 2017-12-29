@@ -44,12 +44,3 @@ A:
 ![](http://ww2.sinaimg.cn/large/0060lm7Tly1fmlc0xwiorj31840cqtb6.jpg)
 
 ##### 3.在将 Team 设置为自己的账户即可
-
-## Q:升级工程文件
-
-> 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；
-- Info：`eros update /platforms/ios/WeexEros/WeexEros/Info.plist`
-- Podfile：`eros update /platforms/ios/WeexEros/Podfile`
-- AppDelegate.m: `eros update /platforms/ios/WeexEros/WeexEros/AppDelegate.m`
-
-升级完后需要再次执行 `eros install --ios`
