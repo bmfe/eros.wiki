@@ -1,2 +1,15 @@
+## 1.1.0 （2017.12.29）
+1. 升级WeexSDK(0.17.0)；
+2. config.eros中添加statusBarHeight、navBarHeight、touchBarHeight、jsVersion参数；
+3. 上传图片module中传入url地址（多地址上传），eros.native.js里面url.image作为默认值；
+4. 优化bmAxios、bmStorage Module 的回调数据格式；
+5. bmRouter Module新增openBrowser方法，使用系统浏览器打开url；
+6. eros.native.js 加密处理;
+7. 新增[bmCommunication](https://github.com/bmfe/eros-template/wiki/bmCommunication)Module，添加打开通讯录选择联系人方法、打开短信发送信息方法、将打电话方法移植到这里；
+8. 升级WeexDevTool：js报错会弹窗提示错误日志 (点击状态栏的 mnt 可以查看更多详细内容)；
+9. 优化加载中介者机制，当拦截器变化时重新加载，刷新页面的时候检查是否已经加载成功；
+11. 新增bmWebsocket Module；
+12. bmRouter Module 新增 setHomePage方法:  作用：重新设置app启动加载的首页，js传path过来，native端会将传过来的path存储到本地，app启动的时候优先读取这个参数来显示首页，没有的话读取 native.js 中的配置；
+
 ## 1.0.1
 1.bmCanera Module updateImage 方法支持自定义url；
