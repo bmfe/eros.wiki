@@ -1,5 +1,15 @@
 ### bmStorage
 
+#### callback返回数据格式
+```js    
+// resData 数据    
+    // {
+    //    status:0,   //状态码，0表示操作成功 9表示操作失败
+    //    errorMsg: '错误信息',
+    //    data: 数据
+    // }
+```js
+
 > 数据存储
 
 **引用方式**
