@@ -78,7 +78,7 @@
 * [开发相关](https://github.com/bmfe/eros-template/wiki/开发相关)
 * [调试相关](https://github.com/bmfe/eros-template/wiki/%E8%B0%83%E8%AF%95%E7%9B%B8%E5%85%B3)
 * [iOS相关](https://github.com/bmfe/eros-template/wiki/iOS%E7%9B%B8%E5%85%B3)
-* [iOS审核相关](https://github.com/bmfe/eros-template/wiki/iOS-%E5%8D%87%E7%BA%A7%E4%BE%9D%E8%B5%96%E9%80%9A%E7%9F%A5%EF%BC%88%E6%97%A7%E7%89%88%E6%9C%AC%E4%BE%9D%E8%B5%96%E6%8F%90%E5%AE%A1%E4%BC%9A%E8%A2%AB%E6%8B%92%E7%BB%9D%EF%BC%89)
+* [iOS更新依赖](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 
 ## 更新日志
 
