@@ -8,7 +8,7 @@ weex.requireModule('moduleName')
 ```js    
 // resData 数据    
 // {
-//    status:0,   //状态码，0表示操作成功 9表示操作失败，数据请求Module bmAxios 此参数为 http请求的状态吗如：200、404、503等
+//    status:0,   //状态码，0表示操作成功 9表示操作失败，数据请求Module bmAxios 此参数为 http请求的状态码如：200、404、503等
 //    errorMsg: '错误描述信息',
 //    data: 数据
 // }
