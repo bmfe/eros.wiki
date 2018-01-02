@@ -2,3 +2,14 @@ weex 对象上暴露出了 `requireModule` 方法来让我们引入自定义或�
 ```
 weex.requireModule('moduleName')
 ```
+
+### Module中的callback方法，我们统一了数据的返回格式
+#### callback返回数据格式
+```js    
+// resData 数据    
+// {
+//    status:0,   //状态码，0表示操作成功 9表示操作失败
+//    errorMsg: '错误信息',
+//    data: 数据
+// }
+```
