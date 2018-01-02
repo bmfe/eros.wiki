@@ -19,8 +19,8 @@ auth.wechat({
 }, function(resDate){
     // resDate
     // {
-    //    resCode:0,
-    //    msg:"微信授权成功"
+    //    status:0,
+    //    errorMsg:"微信授权成功"
     //    data:{
     //        name:'小花同学',
     //        uid:'微信返回唯一标示'
@@ -37,8 +37,8 @@ auth.wechat({
 var resData = auth.canUseTouchId()
     // resDate
     // {
-    //    resCode:0,       // 不支持返回 9 
-    //    msg:"此设备支持 Touch Id"
+    //    status:0,       // 不支持返回 9 
+    //    errosMsg:"此设备支持 Touch Id"
     //    data:{}
     // }
 ```
@@ -52,8 +52,8 @@ auth.touchId({
 }, function(resData){
     // resDate
     // {
-    //    resCode:0,       // 认证失败返回 9 
-    //    msg:"指纹认证成功"
+    //    status:0,       // 认证失败返回 9 
+    //    errorMsg:"指纹认证成功"
     //    data:{}
     // }
 })
