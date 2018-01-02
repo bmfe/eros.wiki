@@ -9,7 +9,7 @@ weex.requireModule('moduleName')
 // resData 数据    
 // {
 //    status:0,   //状态码，0表示操作成功 9表示操作失败
-//    errorMsg: '错误信息',
+//    errorMsg: '错误描述信息',
 //    data: 数据
 // }
 ```
