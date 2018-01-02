@@ -15,9 +15,13 @@ var geolocation = weex.requireModule('bmGeolocation')
 ```js
 geolocation.getGeolocation(function(resDate){
         // resDate
-        // {   
-        //      locationLat: '',    纬度
-        //      locationLng: ''        经度
+        // {
+        //    status: 0,
+        //    errorMsg: '',
+        //    data : {   
+        //      locationLat: '纬度',    
+        //      locationLng: '经度'     
+        //    }
         // }
 })
 ```
