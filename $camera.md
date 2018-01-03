@@ -7,7 +7,7 @@
 示例：
 
 ```js
-this.$camera.scan((resData) => {
+this.$camera.scan().then((resData) => {
     console.log(resData.data)
 })
 ```
