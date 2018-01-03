@@ -1,4 +1,4 @@
-## 旧版本升级
+## 升级注意事项
 版本升级需要更新工程文件，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 
 ## 1.1.0 （2017.12.29）
