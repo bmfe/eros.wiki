@@ -24,5 +24,15 @@ this.$pay.wechat({
 })
 ```
 
+注意：
+
+微信支付需要在`eros.native.js`中配置相关信息：
+```js
+"wechat": {
+    "enabled": "true", //enabled设为true微信相关操作（如分享、支付）才生效
+    "appId": "",
+    "appSecret": ""
+}
+```
 
 
