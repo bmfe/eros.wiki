@@ -27,5 +27,13 @@ Api：
   * **WechatSession**：微信好友。
   * **WechatTimeLine**：分享至朋友圈。
 
+注意：
 
-
+微信分享需要在`eros.native.js`中配置相关信息：
+```js
+"wechat": {
+    "enabled": "true", //enabled设为true微信相关操作（如分享、支付）才生效
+    "appId": "",
+    "appSecret": ""
+}
+```
