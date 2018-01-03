@@ -7,7 +7,7 @@
 示例：
 
 ```js
-this.$geo.get((resData) => {
+this.$geo.get().then((resData) => {
     console.log(resData)
 })
 ```
