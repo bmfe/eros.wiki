@@ -55,6 +55,7 @@ bmImage.preview({
 bmImage.pick({
     maxCount: 9,                 // 一次最多可选择图片数量 最大支持9张
     imageWidth: 1000,            // 图片宽度（根据宽度按比例裁剪）可以不传默认为 800px
+    allowCrop,                   // 是否允许编辑（只有当 maxCount == 1时 此参数才会生效）
 },function(resData){
     // 返回图片路径集合
 })
