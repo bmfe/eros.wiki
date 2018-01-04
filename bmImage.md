@@ -31,7 +31,22 @@ bmImage.uploadImage({
 })
 ```
 
-* 打开照相机拍照并返回图片路径：`camera(info,callback)`
+* 打开照相机拍照并返回图片路径：`camera(callback)`
 ```js
+bmImage.camera(function(resData){
+    //
+})
+```
 
+* 调起图片浏览器 `preview(info,callback)`
+
+```js
+// 示例
+bmImage.preview({
+    index: 2,                     // 所点击图片下标
+    images: ['1','2','3'],        // 图片的网络地址
+    type: 'network'               // 图片的来源,目前只支持网络图片 
+}, function(resDate){
+    // resDate 为空
+})
 ```
