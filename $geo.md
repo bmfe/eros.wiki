@@ -7,8 +7,10 @@
 示例：
 
 ```js
-this.$geo.get().then((resData) => {
-    console.log(resData)
+this.$geo.get().then(data => {
+    console.log(data)
+}, error => {
+    console.log(error)
 })
 ```
 
