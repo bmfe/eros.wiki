@@ -12,7 +12,7 @@ var router = weex.requireModule('bmRouter')
 
 * 打开新的页面`open(info, callback)`
 
-```js
+ ```js
 // 示例：
 require('@weex-module/bmRouter')
 router.open({
@@ -31,7 +31,7 @@ router.open({
 
 * 获取上个页面传的参数 `getParams(callback)`
 
-```js
+ ```js
 // 示例
 router.getParams(function(params){
     // 获取参数信息
@@ -41,7 +41,7 @@ router.getParams(function(params){
 
 * 返回页面（可以返回多级页面）`router.back(info, callback)`
 
-```js
+ ```js
 // 示例
 router.back({
     length: 1,                      // 返回多少级页面（animateType == PUSH 时起作用)默认为1，如果数值超过页面最大层级，将返回第一个页面
@@ -53,7 +53,7 @@ router.back({
 
 * 跳转地图页面（目前页面为原生实现的）`toMap(info)`
 
-```js
+ ```js
 // 示例
 router.toMap(
     type:'NAVIGATION',                          //type类型：NAVIGATION(表现方式为：地图上添加起点终点标示大头针，终点标示上面有个导航的按钮)
@@ -69,7 +69,7 @@ router.toMap(
 
 * 打开 WebView(App内打开) 页面 `toWebView(info)`
 
-```js
+ ```js
 // 示例
 router.toWebView({
     url: url,              // 页面 url
@@ -86,22 +86,35 @@ router.toWebView({
 
 * 使用系统浏览器打开url `openBrowser(url)`
 
-```js
+ ```js
 // 示例
 router.openBrowser('https://eros.com')
 ```
 
-* 重新加载当前Weex页面 `refresh`
+* 重新加载当前Weex页面 `refresh()`
 
-```js
+ ```js
 // 示例
 router.refresh()
 ```
-* 关闭当前Weex页面 `finish`
+* 关闭当前Weex页面 `finish()`
 
-```js
+ > 只适用于 Android，当屏蔽掉物理返回键的时候，可以调用此方法来返回上一个页面   
+
+ ```js
 // 示例
 router.finish()
 ```
 
+* 设置App启动首页 `setHomePage(path)`
 
+ > 设置app启动加载的首页，native端会将传过来的path存储到本地，app启动的时候优先读取这个参数来显示首页，没有的话读取 native.js 中填写的 homePage <br>
+ 注意：path 路径格式需要与 homePage 一致从 `/pages/...`开始
+
+ ```js
+// 示例
+//首页为登录页面
+router.setHomePage('/pages/eros-demos/login/index.js')
+//登录成功后切换到首页
+router.setHomePage('/pages/eros-demos/home/index.js')
+```
