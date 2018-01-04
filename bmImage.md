@@ -68,7 +68,7 @@ bmImage.pick({
 ```js
 // 示例
 bmImage.preview({
-    index: 2,                     // 所点击图片下标
+    index: 2,                     // 所点击图片下标(下标从 0 开始)
     images: ['1','2','3']         // 图片地址支持 网络图片，及本地图片 和 bmlocal（jsbundle中的图片）
 }, function(resDate){
     // resDate 为空
