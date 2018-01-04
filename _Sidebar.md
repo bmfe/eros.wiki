@@ -79,7 +79,7 @@
 * [调试相关](https://github.com/bmfe/eros-template/wiki/%E8%B0%83%E8%AF%95%E7%9B%B8%E5%85%B3)
 * [iOS相关](https://github.com/bmfe/eros-template/wiki/iOS%E7%9B%B8%E5%85%B3)
 * [iOS更新依赖](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
-
+* [Android相关](https://github.com/bmfe/eros-template/wiki/Android相关)
 ## 更新日志
 
 * [android](https://github.com/bmfe/eros-template/wiki/update-android)
