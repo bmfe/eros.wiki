@@ -1,6 +1,6 @@
 ## Q：Android 如何修改包名（同一个手机可以跑2个eros 项目）。
 
-A: (本答案由 网友 阿古和刘鹏 贡献~)
+A: (本答案由 网友 阿古和刘鹏 贡献~)  
 1.修改applicationId（gradle.properties）。
 2.修改签名设置app/build.gradle里面的signingConfigs
 AS下创建新的签名文件教程：http://blog.csdn.net/sunbinkang/article/details/74990292，
