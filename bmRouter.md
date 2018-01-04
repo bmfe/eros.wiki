@@ -115,6 +115,6 @@ router.finish()
 // 示例
 //首页为登录页面
 router.setHomePage('/pages/eros-demos/login/index.js')
-//登录成功后切换到首页
+//登录成功后切换到home页面
 router.setHomePage('/pages/eros-demos/home/index.js')
 ```
