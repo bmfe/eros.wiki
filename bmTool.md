@@ -64,5 +64,14 @@ tool.copyString('复制的内容', function(resData){
 tools.addWatermark('我是水印')
 ```
 
+* 扫一扫：`scan(callback)`
+
+```js
+tools.scan(function(resDate){
+    //
+    // {text:"扫码结果"}
+    //
+})
+```
 
 
