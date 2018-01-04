@@ -75,7 +75,8 @@ Api：
 
 * **backCallback（Function）**：页面返回时的回调。
 
-* **isRunBackCallback（Boolean）**：是否触发页面返回时的回调并禁用返回，默认触发。
+注意：
+**backCallback方法触发时，会禁用返回功能。**
 
 ### **$router.back**
 
