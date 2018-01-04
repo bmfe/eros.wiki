@@ -31,6 +31,7 @@ axios.fetch({
 ```
 
 * 上传图片 `uploadImage(requestInfo,images,callback)`
+> 将拍的照片，或者从相册选择的图片上传至服务器，注意：images 为图片本地路径的集合
 
 ```js
 // 示例
