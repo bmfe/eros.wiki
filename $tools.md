@@ -31,6 +31,9 @@ this.$tools.isInstallWXApp().then(resData => {
     // 成功的回调
 }, error => {})
 ```
+注意：
+
+**必须在`eros.native.js`中配置才能生效**
 
 ### getCid
 
@@ -43,6 +46,9 @@ this.$tools.getCid().then(resData => {
     // 成功的回调
 }, error => {})
 ```
+注意：
+
+**必须在`eros.native.js`中配置才能生效**
 
 ### copyString
 
