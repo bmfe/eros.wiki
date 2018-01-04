@@ -13,3 +13,11 @@ com.benmu.weex.example.categoty.debug改成一样的，
 com.xuesi.demo.example.categoty.web，  
 com.xuesi.demo.example.categoty.debug  
 
+## Q：可能您Import Project 之后会发现
+```
+Failed to resolve: com.android.support:appcompat-v7:25.3.1 
+Add Google Maven repository and sync project 
+Show in File
+Show in Project Structure dialog 
+```
+A： 这时候您可以直接点击 Add Google Maven repository and sync project 等待编译完成即可
