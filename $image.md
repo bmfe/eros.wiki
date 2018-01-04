@@ -18,7 +18,7 @@ this.$image.upload({
     header: {}                   // 自定义请求 header
 })
 .then(resData => {
-    console.log(resData.data)    // [url1, url2...]
+    console.log(data)    // [url1, url2...]
 }, error => {
     console.log(error)
 })
