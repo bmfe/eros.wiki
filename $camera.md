@@ -8,7 +8,7 @@
 
 ```js
 this.$camera.scan().then((resData) => {
-    console.log(resData.data)
+    console.log(resData)
 })
 ```
 
