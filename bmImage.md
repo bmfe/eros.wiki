@@ -1,11 +1,11 @@
-### bmCamera
+### bmImage
 
 > 图片相关，拍照/系统相册选图并上传图片、预览图片
 
 **引用方式**
 
 ```js
-var camera = weex.requireModule('bmImage')
+var bmImage = weex.requireModule('bmImage')
 ```
 
 **API** 
@@ -13,7 +13,7 @@ var camera = weex.requireModule('bmImage')
 * 拍照/相册选图并上传服务器\(支持多选\)：`uploadImage(info,callback)`
 
 ```js
-camera.uploadImage({
+bmImage.uploadImage({
     url: https:xxx.com/img	 // 图片上传地址(可以不传，默认使用native.js中配置的imageUrl)
     maxCount: 9,                 // 一次最多可选择图片数量 最大支持9张
     imageWidth: 1000,            // 图片宽度（根据宽度按比例裁剪）可以不传默认为 800px
@@ -29,4 +29,9 @@ camera.uploadImage({
     //      data: ['url1','url2']  //图片地址集合
     //   }
 })
+```
+
+* 打开照相机拍照并返回图片路径：`camera(info,callback)`
+```js
+
 ```
