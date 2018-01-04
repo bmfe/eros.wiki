@@ -30,5 +30,21 @@ axios.fetch({
 })
 ```
 
+* 上传图片 `uploadImage(requestInfo,images,callback)`
 
+```js
+// 示例
+axios.uploadImage({
+    url: https:xxx.com/img	 // 图片上传地址(可以不传，默认使用native.js中配置的imageUrl)
+    params: {}		         // 上传图片附加参数可为空
+    header: {}		         // 上传图片附加请求头可为空
+}, function(resData){                        
+    // resData 数据    
+    // {
+    //    status:200,   // http 请求状态吗
+    //    errorMsg: '错误信息',
+    //    data: ['url1','url2']  //图片地址集合
+    // }
+})
+```
 
