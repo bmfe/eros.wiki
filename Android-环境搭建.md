@@ -23,7 +23,7 @@ $ eros install --android   // 这里不要使用sudo 权限，否则项目可能
 
 > 可能您第一次构建的时间太长您也可以尝试[解决Android Studio第一次导入项目太慢](https://www.jianshu.com/p/ba8189146a6b)。实在不行就请耐心等待Android Studio 自己构建完成吧
 
-> 如果您并不能成功的运行起来,您可以尝试去后面看看[常见问题](https://github.com/bmfe/eros-template/wiki/Android-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)。
+> 如果您并不能成功的运行起来,您可以尝试去后面看看[常见问题](https://github.com/bmfe/eros-template/wiki/Android%E7%9B%B8%E5%85%B3)。
 
 ### 如果您已可以看见页面了，其实它是一些本地的页面，如果你想尝试连接远端页面。
 * 启动服务
@@ -46,14 +46,5 @@ $ sudo eros dev
 >如果您的网络无法直接访问您的服务那么你可能需要配置下[代理](https://github.com/bmfe/eros-template/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA#%E4%BB%A3%E7%90%86%E8%BD%AF%E4%BB%B6)，让手机可以直接通过localhost 访问到您的电脑。
 
 
-### 常见问题
-1、可能您Import Project 之后会发现
-```
-Failed to resolve: com.android.support:appcompat-v7:25.3.1 
-Add Google Maven repository and sync project 
-Show in File
-Show in Project Structure dialog 
-```
-答： 这时候您可以直接点击 Add Google Maven repository and sync project 等待编译完成即可
 
 
