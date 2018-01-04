@@ -39,7 +39,10 @@ axios.uploadImage({
     url: https:xxx.com/img	 // 图片上传地址(可以不传，默认使用native.js中配置的imageUrl)
     params: {}		         // 上传图片附加参数可为空
     header: {}		         // 上传图片附加请求头可为空
-}, function(resData){                        
+}, [
+    'path1',
+    'path2'
+],function(resData){                        
     // resData 数据    
     // {
     //    status:200,   // http 请求状态吗
