@@ -190,19 +190,6 @@ Api：
   * **longitude（String）**：目的地经度。
   * **latitude（String）**：目的地纬度。
 
-### $router.toCallPhone
-
-跳转拨打电话页面。
-
-示例：
-
-```js
-this.$router.toCallPhone('110')
-```
-
-Api：
-
-* **phone（String）**：电话号码。
 
 
 
