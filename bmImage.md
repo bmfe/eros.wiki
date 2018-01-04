@@ -45,7 +45,7 @@ bmImage.camera(function(resData){
 bmImage.preview({
     index: 2,                     // 所点击图片下标
     images: ['1','2','3'],        // 图片的网络地址
-    type: 'network'               // 图片的来源,目前只支持网络图片 
+    type: 'network'               // 图片的来源,目前支持网络图片 "network",本地图片 "local"
 }, function(resDate){
     // resDate 为空
 })
