@@ -4,6 +4,7 @@
 2. 新增[bmImage](https://github.com/bmfe/eros-template/wiki/bmImage) Module，将图片相关方法统一放到此Module中，bmCamera及bmBrowserImg Module已经废弃，后续版本中移除；
 3. [bmAxios](https://github.com/bmfe/eros-template/wiki/bmAxios) Module 新增 uploadImage 方法，用于上传本地图片；
 4. 扫一扫功能移植到了[bmTool](https://github.com/bmfe/eros-template/wiki/bmTool) Module 中；
+5. 预览图片 preview 方法支持浏览本地图片及 jsbundle 中的图片；
 
 ## 1.1.0 （2017.12.29）
 此版本升级需要更新工程文件：`install.sh、podFile`，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
