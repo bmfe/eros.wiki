@@ -1,11 +1,11 @@
 ## 升级工程文件
 > 更新前记得将工程备份 <br>
-> 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；
+> 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；<br>
 以下是个文件路径
 - install.sh: `/platforms/ios/WeexEros/install.sh`
 - Info：`/platforms/ios/WeexEros/WeexEros/Info.plist`
 - Podfile：`/platforms/ios/WeexEros/Podfile`
-- AppDelegate.m: `/platforms/ios/WeexEros/WeexEros/AppDelegate.m`
+- AppDelegate.m: `/platforms/ios/WeexEros/WeexEros/AppDelegate.m` <br>
 升级完后需要再次执行 `eros install --ios`
 
 ## 移除ATSDK
