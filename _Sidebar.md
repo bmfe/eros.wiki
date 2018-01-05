@@ -32,6 +32,7 @@
 * [$notice](https://github.com/bmfe/eros-template/wiki/$notice)
 * [$image](https://github.com/bmfe/eros-template/wiki/$image)
 * [$geo](https://github.com/bmfe/eros-template/wiki/$geo)
+* [$coms](https://github.com/bmfe/eros-template/wiki/$coms)
 * [$camera](https://github.com/bmfe/eros-template/wiki/$camera)
 * [$pay](https://github.com/bmfe/eros-template/wiki/$pay)
 * [$font](https://github.com/bmfe/eros-template/wiki/$font)
@@ -82,7 +83,7 @@
 * [iOS更新依赖](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 * [Android相关](https://github.com/bmfe/eros-template/wiki/Android相关)
 ## 更新日志
-
+* [汇总](https://github.com/bmfe/eros-template/wiki/update-all)
 * [android](https://github.com/bmfe/eros-template/wiki/update-android)
 * [ios](https://github.com/bmfe/eros-template/wiki/update-ios)
 * [cli](https://github.com/bmfe/eros-template/wiki/update-cli)
