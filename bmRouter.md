@@ -97,13 +97,13 @@ router.openBrowser('https://eros.com')
 // 示例
 router.refresh()
 ```
-* 关闭当前Weex页面 `finish()`
+* 关闭当前Weex页面 `finishPage()` （原 finish() 方法 ）
 
  > 只适用于 Android，当屏蔽掉物理返回键的时候，可以调用此方法来返回上一个页面   
 
  ```js
 // 示例
-router.finish()
+router.finishPage()
 ```
 
 * 设置App启动首页 `setHomePage(path)`
