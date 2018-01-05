@@ -43,7 +43,7 @@ axios.uploadImage({
       'path1',
       'path2'
     ]
-}, ,function(resData){                        
+} ,function(resData){                        
     // resData 数据    
     // {
     //    status:200,   // http 请求状态吗
