@@ -120,16 +120,6 @@ this.$router.getParams().then(resData => {
 
 resData.data 是你在上一个页面中调用 $router.open 跳转传递的 params 参数。
 
-### $router.refresh
-
-重新加载并渲染当前 js ，并重新走生命周期。
-
-示例：
-
-```js
-this.$router.refresh()
-```
-
 ### $router.refresh 
 
 重新加载并渲染当前 js ，并重新走生命周期。
