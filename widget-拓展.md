@@ -40,3 +40,4 @@ this.$toast({
 })
 ```
 
+当然开发者也可以根据 `es6` 的 `class` 来编写自己的 widget，widget 中已有 **axios** 和 **router** 为`class` 编写，可以自行参考
