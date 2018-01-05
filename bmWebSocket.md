@@ -9,3 +9,11 @@ bmbmWebSocket用于创建一个webSocket会话，api和使用方式与[weex官�
 
 ### close(code,reason)
 关闭 WebSockets 的链接
+### onopen
+链接打开的监听
+### onmessage(options)
+消息事件的监听器
+### onclose(options)
+关闭事件的监听器
+### onerror(options)
+错误事件的监听器
