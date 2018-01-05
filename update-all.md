@@ -1,0 +1,7 @@
+## 2018.1.5
+1. 添加一键调试，不需要扫一扫即可调用调试，模拟器现在也可以调试了；需要在 `eros.native.js` 中添加 `debugServer`，添加方式请看[eros.native.js 配置教程](https://github.com/bmfe/eros-template/wiki/%E9%85%8D%E7%BD%AE%E7%9B%B8%E5%85%B3);
+2. 新增bmImage Module,将图片相关操作统一放到此Module中；
+3. 支持直接打开相机拍照或直接打开相册选择图片并返回本地路径；
+4. 新增上传本地图片方法，用于上传上面👆选择的图片；
+5. 预览图片支持浏览 网络图片、本地图片及 jsbundle 中的图片；
+6. 优化了bmchat组件，通过修改html代码确定内容高度===bmchat组件设置的高度；（感谢：阳光只要七十米）
