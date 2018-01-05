@@ -1,4 +1,4 @@
-# 已废弃，请使用 bmImage Module的相关方法
+# 即将废弃，请使用 bmImage Module的相关方法
 ### bmBrowserImg
 
 > 图片浏览器
