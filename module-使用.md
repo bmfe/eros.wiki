@@ -1,3 +1,6 @@
+## 直接使用`Module`
+> 请优先使用我们扩展的 `widget`，不建议直接使用`Module`，如果需要直接引用`Module`的话，一定要自己在封装一层类似我们的 widget，因为原生Module在后续版本中可能会有所修改，统一封装一层对以后升级改动会小一些！
+
 weex 对象上暴露出了 `requireModule` 方法来让我们引入自定义或者 weex 定义的模块。
 ```
 weex.requireModule('moduleName')
