@@ -1,6 +1,9 @@
 ## 升级工程文件
 > 更新前记得将工程备份 <br>
 > 有些更新需要更新工程文件，通过 `instal`更新不到，需要使用 `eros update` 命令；<br>
+
+在终端输入 `eros update` 后按提示输入文件的路径即可更新
+
 以下是个文件路径
 - install.sh: `/platforms/ios/WeexEros/install.sh`
 - Info：`/platforms/ios/WeexEros/WeexEros/Info.plist`
