@@ -1,12 +1,12 @@
-## 升级注意事项
-版本升级需要更新工程文件，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 ## 1.1.1 （2018.1.5）
+此版本升级需要更新工程文件：`install.sh`，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 1.添加一键调试，不需要扫一扫即可调用调试，模拟器现在也可以调试了；需要在 `eros.native.js` 中添加 `debugServer`，添加方式请看[eros.native.js 配置教程](https://github.com/bmfe/eros-template/wiki/%E9%85%8D%E7%BD%AE%E7%9B%B8%E5%85%B3);
 2.新增[bmImage](https://github.com/bmfe/eros-template/wiki/bmImage) Module，将图片相关方法统一放到此Module中，bmCamera及bmBrowserImg Module已经废弃，后续版本中移除；
 3.[bmAxios](https://github.com/bmfe/eros-template/wiki/bmAxios) Module 新增 uploadImage 方法，用于上传本地图片；
 4.扫一扫功能移植到了[bmTool](https://github.com/bmfe/eros-template/wiki/bmTool) Module 中；
 
 ## 1.1.0 （2017.12.29）
+此版本升级需要更新工程文件：`install.sh、podFile`，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 1. 升级WeexSDK(0.17.0)[weex更新说明](https://weex.incubator.apache.org/cn/releasenote.html)；
 2. [config.eros](https://github.com/bmfe/eros-template/wiki/%E5%85%A8%E5%B1%80%E5%B1%9E%E6%80%A7)中添加statusBarHeight、navBarHeight、touchBarHeight、jsVersion参数；
 3. [bmCamera](https://github.com/bmfe/eros-template/wiki/bmCamera) Module updateImage 方法支持自定义request header；
