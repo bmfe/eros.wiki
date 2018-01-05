@@ -1,3 +1,4 @@
+# 即将废弃：请使用 bmImage Module 的相关方法， 扫一扫方法移植到了 bmTool Module中
 ### bmCamera
 
 > 扫一扫、拍照/系统相册选图并上传图片
