@@ -30,19 +30,20 @@ axios.fetch({
 })
 ```
 
-* 上传图片 `uploadImage(requestInfo,images,callback)`
+* 上传图片 `uploadImage(info,callback)`
 > 将拍的照片，或者从相册选择的图片上传至服务器，注意：images 为图片本地路径的集合
 
 ```js
 // 示例
 axios.uploadImage({
-    url: https:xxx.com/img	 // 图片上传地址(可以不传，默认使用native.js中配置的imageUrl)
-    params: {}		         // 上传图片附加参数可为空
-    header: {}		         // 上传图片附加请求头可为空
-}, [
-    'path1',
-    'path2'
-],function(resData){                        
+    url: https:xxx.com/img,	 // 图片上传地址(可以不传，默认使用native.js中配置的imageUrl)
+    params: {},		         // 上传图片附加参数可为空
+    header: {},		         // 上传图片附加请求头可为空
+    images:[                     // 要上传的本地图片路径集合
+      'path1',
+      'path2'
+    ]
+}, ,function(resData){                        
     // resData 数据    
     // {
     //    status:200,   // http 请求状态吗
