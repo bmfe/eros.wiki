@@ -67,7 +67,7 @@ this.$tools.copyString("weex-eros").then(resData => {
 示例：
 
 ```js
-this.$camera.scan().then((resData) => {
+this.$tools.scan().then((resData) => {
     console.log(resData)
 })
 ```
