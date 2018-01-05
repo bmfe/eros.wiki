@@ -4,7 +4,7 @@
 
 在终端输入 `eros update` 后按提示输入文件的路径即可更新
 
-以下是个文件路径
+以下是每个文件路径
 - install.sh: `/platforms/ios/WeexEros/install.sh`
 - Info：`/platforms/ios/WeexEros/WeexEros/Info.plist`
 - Podfile：`/platforms/ios/WeexEros/Podfile`
