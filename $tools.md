@@ -60,7 +60,7 @@ this.$tools.copyString("weex-eros").then(resData => {
 }, error => {})
 ```
 
-#### scan
+### scan
 
 > 掉起 app 扫一扫。
 
