@@ -3,6 +3,24 @@
 $ eros update
 ```
 > 输入你想要覆盖的路径，可以是文件可以是文件夹，请谨慎使用，如果您里面文件夹已经做修改还是建议您先提交或者直接参考 github 上的模板代码进行修改。
+## 2018-01-05
+widget拓展 : 
+* $tools.scan 扫一扫
+
+* $image.camera 照相返回图片地址
+* $image.pick   选择本地图片 返回本地图片地址 (可直接在 image 标签 src 中使用)
+* $image.preview  预览图片 可预览本地和线上图片
+* $image.upload 上传图片
+* $image.pickAndUpload 选取本地图片并上传
+
+* $router.openBrowser 用内置浏览器打开一个网址
+
+* $coms.call 打电话
+* $coms.sms 发消息
+* $coms.contacts 打开联系人页面
+
+> 重要修改：原 $image.upload 修改为 $image.pickAndUpload 选取本地图片并上传
+
 
 ## 2017-12-29
 * 模板更新： widget 更新优化
