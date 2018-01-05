@@ -15,9 +15,7 @@ var camera = weex.requireModule('bmCamera')
 
 ```js
 camera.scan(function(resDate){
-    //
-    // {text:"扫码结果"}
-    //
+    
 })
 ```
 
