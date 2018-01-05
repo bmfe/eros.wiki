@@ -68,9 +68,6 @@ tools.addWatermark('我是水印')
 
 ```js
 tools.scan(function(resDate){
-    //
-    // {text:"扫码结果"}
-    //
 })
 ```
 
