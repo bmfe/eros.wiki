@@ -31,7 +31,7 @@ this.$image.pickAndUpload({
 * **allowCrop**（**Boolean**）：是否允许编辑（只有当 `maxCount == 1`时 此参数才会生效） 默认是 `false`。
 * **params**（**Object**）：删除图片的时候传递的参数。
 * **header**（**Object**）：上传图片自定义请求 header，可以放 token 之类的值。
-
+---
 
 #### upload
 
@@ -60,7 +60,7 @@ this.$image.upload({
 * **params**（**Object**）：删除图片的时候传递的参数。
 * **header**（**Object**）：上传图片自定义请求 header，可以放 token 之类的值。
 * **source**（**Array[String]**）：图片的路径，本地图片通过`pick`可以获取到本地路径。
-
+---
 #### camera
 
 > 拍照并获取图片地址。
@@ -83,7 +83,7 @@ this.$image.camera({
 参数：
 * **imageWidth**（**Number**）：图片宽度（根据宽度按比例裁剪）可以不传默认为 `800px` 默认是`0`。
 * **allowCrop**（**Boolean**）：是否允许编辑（只有当 `maxCount == 1`时 此参数才会生效） 默认是 `false`。
-
+---
 #### pick
 
 > 选取本地图片并处理。
@@ -108,7 +108,7 @@ this.$image.pick({
 * **maxCount**（**Number**）：一次最多可选择图片数量 最大支持`9`张 默认是`1`。
 * **imageWidth**（**Number**）：图片宽度（根据宽度按比例裁剪）可以不传默认为 `800px` 默认是`0`。
 * **allowCrop**（**Boolean**）：是否允许编辑（只有当 `maxCount == 1`时 此参数才会生效） 默认是 `false`。
-
+---
 
 #### preview 
 
@@ -127,7 +127,7 @@ this.$image.preview({
 
 * **index**（**Number**）：所点击图片下标。
 * **images**（**Array**）：图片的网络地址集合。
-
+---
 
 
 #### borwser （下个大版本会抛弃，请使用 `preview`）
