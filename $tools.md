@@ -62,7 +62,7 @@ this.$tools.copyString("weex-eros").then(resData => {
 
 ### scan
 
-> 掉起 app 扫一扫。
+> 调起 app 扫一扫。
 
 示例：
 
