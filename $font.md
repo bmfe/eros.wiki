@@ -34,7 +34,7 @@ Api:
 示例：
 
 ```js
-this.$font.getFontSize( resData => {
+this.$font.getFontSize().then(resData => {
     console.log(resData)
 })
 ```
