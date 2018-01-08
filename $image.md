@@ -81,7 +81,7 @@ this.$image.camera({
 ```
 
 参数：
-* **imageWidth**（**Number**）：图片宽度（根据宽度按比例裁剪）可以不传默认为 `800px` 默认是`0`。
+* **imageWidth**（**Number**）：图片宽度（根据宽度按比例裁剪）可以不传默认为 `800px`。
 * **allowCrop**（**Boolean**）：是否允许编辑（只有当 `maxCount == 1`时 此参数才会生效） 默认是 `false`。
 ---
 #### pick
