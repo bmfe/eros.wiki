@@ -14,8 +14,9 @@ var bmCommunication = weex.requireModule('bmCommunication')
 **API**
 
 * 打电话 `call(info)`
-> 参数： to：电话号码 <br>
-         tip: 是否显示弹窗 （Android有效，iOS上默认有弹窗提示）
+> 参数： <br>
+to：电话号码 <br>
+tip: 是否显示弹窗 （Android有效，iOS上默认有弹窗提示）
 
 ```js
 // 示例
