@@ -1,3 +1,12 @@
+# 2.0.8
+1. 修复axios bug
+2. 修复setHomePage方法没有立即生效问题。
+3. 修复sms 发短信崩溃问题。
+4. 修复调试按钮点击崩溃问题。
+5. 修复call方法总是110问题。
+6. 修复预览本地图片问题。
+7. 修改返回格式status问题
+
 # 2.0.7
 1. 添加一键调试，不需要扫一扫即可调用调试，模拟器现在也可以调试了；需要在 `eros.native.js` 中添加 `debugServer`，添加方式请看[eros.native.js 配置教程](https://github.com/bmfe/eros-template/wiki/%E9%85%8D%E7%BD%AE%E7%9B%B8%E5%85%B3);
 2. 新增[bmImage](https://github.com/bmfe/eros-template/wiki/bmImage) Module，将图片相关方法统一放到此Module中，bmCamera及bmBrowserImg Module已经废弃，后续版本中移除；
