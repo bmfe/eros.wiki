@@ -12,6 +12,10 @@
 this.$coms.call( 110 )
 ```
 
+##### Arguments
+* to `(Number)` 电话号码
+* tip `(boolean)`  `(default: true)` `only Android` 是否显示拨打弹窗
+
 #### sms
 
 > 发短信。（仅真机）
