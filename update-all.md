@@ -5,6 +5,8 @@
 
 > 推荐中大型项目，使用开启此项功能，来增加代码的拓展性，维护性，减少 BUG，无用代码等。
 
+特别感谢 **Eric Xiao** 提出了 `eslint` 代码规范的建议，并贡献了 `.eslintrc`，`.editorconfig` 2个文件。
+
 ### 安卓
 1. 修复axios bug
 2. 修复setHomePage方法没有立即生效问题。
