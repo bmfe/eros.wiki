@@ -18,7 +18,7 @@ this.$image.pickAndUpload({
     header: {}                   // 自定义请求 header
 })
 .then(resData => {
-    console.log(data)    // [url1, url2...]
+    console.log(resData)    // [url1, url2...]
 }, error => {
     console.log(error)
 })
@@ -49,7 +49,7 @@ this.$image.upload({
     source: []                   // 图片路径
 })
 .then(resData => {
-    console.log(data)    // [url1, url2...]
+    console.log(resData)    // [url1, url2...]
 }, error => {
     console.log(error)
 })
@@ -74,7 +74,7 @@ this.$image.camera({
     allowCrop: true                  
 })
 .then(resData => {
-    console.log(data)   
+    console.log(resData)   
 }, error => {
     console.log(error)
 })
@@ -98,7 +98,7 @@ this.$image.pick({
     allowCrop: true                  
 })
 .then(resData => {
-    console.log(data)   
+    console.log(resData)   
 }, error => {
     console.log(error)
 })
