@@ -9,11 +9,11 @@
 示例：
 
 ```js
-this.$coms.call( 110 )
+this.$coms.call('10086')
 ```
 
 ##### Arguments
-* to `(Number)` 电话号码
+* to `(string)` 电话号码
 * tip `(boolean)`  `(default: true)` `only Android` 是否显示拨打弹窗
 
 #### sms
