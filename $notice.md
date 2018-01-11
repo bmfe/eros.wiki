@@ -81,7 +81,6 @@ this.$notice.toast({
 Api：
 
 * **message（String）**：吐丝信息。**\(必填\)**
-* **duration（Number）**：吐丝保留时长，默认不传会根据 message 大小自动计算显示时长。
 
 
 
