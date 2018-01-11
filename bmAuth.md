@@ -11,6 +11,7 @@ var auth = weex.requireModule('bmAuth')
 **API**
 
 * 调用微信登录认证 `wechat(info,callback)`
+> 使用微信登录之前，需要在 native.js 中配置 umeng（友盟）及wecaht（微信）的信息
 
 ```js
 // 示例
