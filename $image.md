@@ -29,7 +29,7 @@ this.$image.pickAndUpload({
 * **maxCount**（**Number**）：一次最多可选择图片数量 最大支持`9`张 默认是`1`。
 * **imageWidth**（**Number**）：图片宽度（根据宽度按比例裁剪）可以不传默认为 `800px` 默认是`0`。
 * **allowCrop**（**Boolean**）：是否允许编辑（只有当 `maxCount == 1`时 此参数才会生效） 默认是 `false`。
-* **params**（**Object**）：删除图片的时候传递的参数。
+* **params**（**Object**）：上传图片的时候传递的参数。
 * **header**（**Object**）：上传图片自定义请求 header，可以放 token 之类的值。
 ---
 
