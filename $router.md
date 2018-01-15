@@ -175,11 +175,46 @@ Api：
 * **title（String）**：页面标题。
 * **type（String）**：type类型：NAVIGATION\(表现方式为：地图上添加起点终点标示大头针，终点标示上面有个导航的按钮\)。
 * **navigationInfo（Object）**：目标页面是否可以返回起始页面。
-  * **title（String）**：目的地名称。
-  * **address（String）**：目的地地址。
-  * **longitude（String）**：目的地经度。
-  * **latitude（String）**：目的地纬度。
+* **title（String）**：目的地名称。
+* **address（String）**：目的地地址。
+* **longitude（String）**：目的地经度。
+* **latitude（String）**：目的地纬度。
 
+### $router.openBrowser 
 
+使用系统浏览器打开url
 
+示例：
 
+```js
+this.$router.openBrowser(url)
+```
+
+Api：
+
+* **url（String）**：需要打开的url地址。
+
+### $router.setHomePage 
+
+设置App启动首页 
+
+示例：
+
+```js
+this.$router.setHomePage(path)
+```
+
+Api：
+
+* **path（String）**：需要设为首页的path路径。
+
+ > native端会将传过来的path存储到本地，app启动的时候优先读取这个参数来显示首页，没有的话读取 native.js 中填写的 homePage <br>
+ 注意：path 路径格式需要与 homePage 一致从 `/pages/...`开始
+
+ ```js
+// 示例
+// 首页为登录页面
+this.$router.setHomePage('/pages/eros-demos/login/index.js')
+// 登录成功后切换到home页面
+this.$router.setHomePage('/pages/eros-demos/home/index.js')
+```
