@@ -10,7 +10,7 @@
 
 ```js
 this.$navigator.setNavigationInfo({
-    navTitle: '',                              // 中间区域标题    
+    title: '',                              // 中间区域标题    
     navShow: true,                          // 是否显示导航栏
     statusBarStyle: 'Default'               // 状态栏文字颜色：Defautl 黑色， LightContent 白色
 }, () => {
