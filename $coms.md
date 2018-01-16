@@ -23,10 +23,7 @@ this.$coms.call('10086')
 示例：
 
 ```js
-this.$coms.sms({
-    to: ['110', '120', '119'],                              
-    content: ''                              
-}).then(data => {
+this.$coms.sms(['110', '120', '119'], '给你发送一条消息').then(data => {
     console.log("发送成功")
 }, error => {
     console.log("发送失败", error)
