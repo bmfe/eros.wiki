@@ -1,4 +1,4 @@
-# 2.0.9 [版本说明](https://github.com/bmfe/eros-template/wiki/%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4%E6%97%A5%E5%BF%97)
+# 2.0.9 (20180117) [版本说明](https://github.com/bmfe/eros-template/wiki/%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4%E6%97%A5%E5%BF%97)
 1. 动态修改activity category  无需在启动activity时进行选择
 2. 修复debug invalidate instance报错
 3. 集成weex性能分析（摇一摇开启）
