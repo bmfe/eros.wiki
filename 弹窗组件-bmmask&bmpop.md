@@ -48,4 +48,24 @@
 
 #### 示例
 
-待补充
+```javascript
+  <bmmask class="mask" animation="transition" position="top" :duration="300" ref="bmmask">
+      <bmpop class="modal-top">
+          <image style="width:550px; height:550px; top:300px; left:100px;" src="bmlocal://assets/demo.jpg"></image>
+      </bmpop>
+  </bmmask>
+
+ .mask {
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   background-color: rgba(0, 0, 0, .4);
+ }
+
+ .modal-top {
+   align-items: flex-start;
+   justify-content: flex-start;
+ }
+```
