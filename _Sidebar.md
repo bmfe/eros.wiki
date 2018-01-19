@@ -63,6 +63,7 @@
 * [图表组件 bmchart](https://github.com/bmfe/eros-template/wiki/%E5%9B%BE%E8%A1%A8%E7%BB%84%E4%BB%B6-bmchart)
 * [富文本 bmrichtext](https://github.com/bmfe/eros-template/wiki/%E5%AF%8C%E6%96%87%E6%9C%AC-bmrichtext)
 * [日期组件 bmcalendar](https://github.com/bmfe/eros-template/wiki/%E6%97%A5%E6%9C%9F%E7%BB%84%E4%BB%B6-bmcalendar)
+* [弹窗组件 bmmask bmpop](https://github.com/bmfe/eros-template/wiki/%E5%BC%B9%E7%AA%97%E7%BB%84%E4%BB%B6-bmmask&bmpop)
 
 ## Android开发
 * [Android二次开发](https://github.com/bmfe/eros-template/wiki/androiddev)
