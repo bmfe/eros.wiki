@@ -43,7 +43,7 @@ $ sudo eros dev
     "bundleUpdate": "http://localhosts:3001/app/check"
   }
 ```
->如果您的网络无法直接访问您的服务那么你可能需要配置下[代理](https://github.com/bmfe/eros-template/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA#%E4%BB%A3%E7%90%86%E8%BD%AF%E4%BB%B6)，让手机可以直接通过![http://app.weex-eros.com:8889] 访问到您的电脑。
+>如果您的网络无法直接访问您的服务那么你可能需要配置下[代理](https://github.com/bmfe/eros-template/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA#%E4%BB%A3%E7%90%86%E8%BD%AF%E4%BB%B6)，让手机可以直接访问到您的电脑的服务。
 
 
 
