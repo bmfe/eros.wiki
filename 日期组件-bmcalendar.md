@@ -9,7 +9,7 @@
 > * dataFormat：日期格式 非必传，默认 yyyy-MM–dd
 > * minimumDate： 最小日期 \(必传参数\) 格式遵守 dataFormat
 > * maximumDate：  最大日期 \(必传参数\)
-> * selectType:  可选值 ‘single’、‘range’、‘multi’，分别对应 单选、区间、多选； 非必填 默认为‘single’
+> * selectType:  可选值 ‘single’、‘range’，分别对应 单选、区间； 非必填 默认为‘single’
 > * startDate：默认选择的日期 非必传
 > * endDate：默认选择的截止日期（selectType为range时生效）非必传
 > * showPlaceholder: 是否显示非当前月的日期占位符 默认不显示;
