@@ -2,8 +2,8 @@
 
 ### eros-template:
 * 全新的 demo
-* 修复了widget中 storage 返回格式不统一的问题
-* this.$image.upload 参数问题
+* fix widget 中 storage 返回格式不统一的问题
+* fix widget 中 this.$image.upload 参数问题
 
 ### eros-cli:
 * 修复了eros build 会 pack 内置包的bug
