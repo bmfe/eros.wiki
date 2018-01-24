@@ -1,31 +1,31 @@
 ## 2018.01.24
 
 ### eros-template:
-全新的 demo
-修复了widget中 storage 返回格式不统一的问题
-this.$image.upload 参数问题
+* 全新的 demo
+* 修复了widget中 storage 返回格式不统一的问题
+* this.$image.upload 参数问题
 
 ### eros-cli:
-修复了eros build 会 pack 内置包的bug
-添加了 eros pack --all 同时打两端内置包
+* 修复了eros build 会 pack 内置包的bug
+* 添加了 eros pack --all 同时打两端内置包
 
 ### ios
-修改bmRouter getParams 没有数据的时候返回空字符串；
-优化bmRichtText,有一定几率不显示的问题；
+* 修改bmRouter getParams 没有数据的时候返回空字符串；
+* 优化bmRichtText,有一定几率不显示的问题；
 
 ### android
-拓展weex.config.eros变量
-修复ToolsMoudle 是否安装微信方法
-修复iconfont不显示问题。
-修改富文本默认字体
-修复一些已知bug
-修复bmCalendar样式不生效问题
-修复滑动事件影响bmRefresh消失问题
-修复了上传图片后返回json数组,现在返回对象
+* 拓展weex.config.eros变量
+* 修复ToolsMoudle 是否安装微信方法
+* 修复iconfont不显示问题。
+* 修改富文本默认字体
+* 修复一些已知bug
+* 修复bmCalendar样式不生效问题
+* 修复滑动事件影响bmRefresh消失问题
+* 修复了上传图片后返回json数组,现在返回对象
 
 ### 迁移指南
-新项目 或者 如果需要查看demo 建议重新 eros init 项目
-老版本如果更新sdk 只需要 eros install 即可
+* 新项目 或者 如果需要查看demo 建议重新 eros init 项目
+* 老版本如果更新sdk 只需要 eros install 即可
 
 ## 2018.01.10
 ### 脚手架及其模板
