@@ -1,3 +1,13 @@
+## 1.1.3
+更新操作：执行`eros install --ios`
+1. 修改bmRouter getParams 没有数据的时候返回空字符串；
+2. 优化bmRichtText,有一定几率不显示的问题；
+
+## 1.1.2 （2018.1.17）
+更新操作：执行 `eros install --ios`
+1. 优化上传图片的数据返回格式；
+2. 优化设置导航栏按钮方法，修复按钮大小显示不一致的问题，并以文档说明；
+
 ## 1.1.1 （2018.1.5）
 此版本升级需要更新工程文件：`install.sh,Podfile`，参考wiki iOS更新依赖中的[升级工程文件](https://github.com/bmfe/eros-template/wiki/iOS-%E6%9B%B4%E6%96%B0%E4%BE%9D%E8%B5%96%E7%9B%B8%E5%85%B3)
 1. 添加一键调试，不需要扫一扫即可调用调试，模拟器现在也可以调试了；需要在 `eros.native.js` 中添加 `debugServer`，添加方式请看[eros.native.js 配置教程](https://github.com/bmfe/eros-template/wiki/%E9%85%8D%E7%BD%AE%E7%9B%B8%E5%85%B3);
