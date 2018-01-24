@@ -3,6 +3,12 @@
 $ eros update
 ```
 > 输入你想要覆盖的路径，可以是文件可以是文件夹，请谨慎使用，如果您里面文件夹已经做修改还是建议您先提交或者直接参考 github 上的模板代码进行修改。
+
+## 2018-01-24
+* 全新的 demo
+* fix widget 中 storage 返回格式不统一的问题
+* fix widget 中 this.$image.upload 参数问题
+
 ## 2018-01-05
 widget拓展 : 
 * $tools.scan 扫一扫
