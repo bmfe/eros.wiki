@@ -1,4 +1,4 @@
-## 1.1.3
+## 1.1.3 （2018.1.24）
 更新操作：执行`eros install --ios`
 1. 修改bmRouter getParams 没有数据的时候返回空字符串；
 2. 优化bmRichtText,有一定几率不显示的问题；
