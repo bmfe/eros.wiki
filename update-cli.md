@@ -4,6 +4,13 @@ $ npm i eros-cli -g
 ```
 
 # 更新日志
+## 2.0.1
+* fix: eros build 会打内置包的情况
+* add: eros pack --all 同时打两端的内置包
+
+## 2.0.0-beta.14-16
+* 添加 eslint 编译
+
 ## 2.0.0-beta.13
 * 修复 windows 上报打包含有 weex-ui 组件的页面，解析错误的bug
 
