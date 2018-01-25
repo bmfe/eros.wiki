@@ -1,15 +1,15 @@
 ## $router（路由）
 
-### config/pages.js
+### src/js/config/routes.js
 
 路由配置
 
-我们在pages.js中配置页面对应js的别名，和导航条显示文案。
+我们在 routes.js 中配置页面对应 js 的别名，和导航条显示文案。
 
-> **主页的导航条默认是隐藏的，如果需要，便在bmRouter的生命周期 viewWillAppear中调用this.$nav.setNavigationInfo来自行设置。**
+> **主页的导航条默认是隐藏的，如果需要，便在bmRouter的生命周期 viewWillAppear 中调用 this.$nav.setNavigationInfo 来自行设置。**
 
 ```js
-// config/pages.js
+// src/js/config/routes.js
 export default {
     // 首页
     'home': {
