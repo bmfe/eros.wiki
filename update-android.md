@@ -1,3 +1,12 @@
+#2.1.0
+1. 拓展weex.config.eros变量
+2. 修复ToolsMoudle 是否安装微信方法
+3. 修复iconfont不显示问题。
+4. 修改富文本默认字体
+5. 修复一些已知bug
+6. 修复bmCalendar样式不生效问题
+7. 修复滑动事件影响bmRefresh消失问题
+
 # 2.0.9 (20180117) [版本说明](https://github.com/bmfe/eros-template/wiki/%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4%E6%97%A5%E5%BF%97)
 1. 动态修改activity category  无需在启动activity时进行选择
 2. 修复debug invalidate instance报错
