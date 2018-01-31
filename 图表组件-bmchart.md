@@ -8,7 +8,7 @@
 
 ### 属性：
 
-* chartInfo：图表数据，请按照 EChart 官方语法书写 \(EChart官网\)；
+* options：图表数据，请按照 EChart 官方语法书写 \(EChart官网\)；
 
 * 兼容所有其他样式
 
@@ -21,7 +21,7 @@
 ```js
 <template>
     <div>  
-        <bmchart style="width:750; height:520;" :chartInfo="chertInfo" @finish='finish'></bmchart>
+        <bmchart style="width:750; height:520;" :options="$format(options)" @finish='finish'></bmchart>
     </div>
 </template>
  
