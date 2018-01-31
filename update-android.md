@@ -1,4 +1,4 @@
-#2.1.0
+# 2.1.0
 1. 拓展weex.config.eros变量
 2. 修复ToolsMoudle 是否安装微信方法
 3. 修复iconfont不显示问题。
