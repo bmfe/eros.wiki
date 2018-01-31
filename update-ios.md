@@ -1,3 +1,9 @@
+## 1.1.4 （2018.1.31）
+更新操作：执行`eros install --ios`
+1. 适配 weex debug 1.0.0版本，改回扫一扫调试；
+2. 修复调用toast message 传num时崩溃的问题;
+3. 优化bmchat图标组件，支持调用方法；
+
 ## 1.1.3 （2018.1.24）
 更新操作：执行`eros install --ios`
 1. 修改bmRouter getParams 没有数据的时候返回空字符串；
