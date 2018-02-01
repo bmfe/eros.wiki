@@ -125,20 +125,23 @@ $ eros init
 按提示选择模板，填写 app/项目名称和版本后在当前路径下会生成对应模板，然后 `cd` 到项目中。
 ![eros-init](http://upload.ouliu.net/i/20171213130643p940k.gif)
 2. 下载所需依赖
+前端依赖：
 ```
 $ npm install
+```
+eros sdk 依赖：
+```
 $ eros install
 ```
 eros install 会让你选择下载依赖：
 * ios: eros ios 开发所需依赖
 * android: eros android 开发所需依赖
-* components: eros 内置了 weex-ui 和 bui 2套组件库，一般来说不用执行，当我们更新 weex-ui 和 bui 的时候可以执行。
 
-**每次 eros 解决了 bug 或者开发/更改了 module 和 component 时，只需要 eros install ，ios 更新前请关闭 xcode， android 会在编辑器 android studio 中弹出同步，点击即可。**
+**每次 eros 解决了 bug 或者开发/更改了 module 和 component 时，只需要 eros install ，ios 更新前请关闭 xcode， android 会在编辑器 android studio 中弹出 `sync` 同步，点击即可。**
 
 ![安卓同步](http://upload.ouliu.net/i/201712121849520zq84.jpeg)
 
-> `eros install` 是执行 iOS/Android 目录中的 install.sh，所以 windows 系统下最好用 Git Bash 等工具，不然无法下载。
+> `eros install` 是执行 iOS/Android 目录中的 scripts/install.platform.sh，所以 windows 系统下最好用 Git Bash 等工具，不然无法下载。
 
 3. 安装完依赖之后:
 * iOS: 会自动打开 `Xcode` ，然后选择一个模拟器，点击左上角的播放(运行)按钮，即可看到内置包中已经内置好的 eros demo.
@@ -155,13 +158,7 @@ eros install 会让你选择下载依赖：
 
 于是 eros 的 demo 便能在模拟器中跑起来了。
 
-![eros-demo](http://upload.ouliu.net/i/20171212233540q8alw.gif)
-
-在 eros demo 中我们可以看到：
-* tab1 中内置了 weex-ui 并有 demo
-* tab2 中内置了 bui 并有 demo
-* tab3 中有大部分 widget 使用的实例
-* tab4 中跑了官方的瀑布流例子和我们编写一个支持手势滑动的多个 List 的类似新闻的实例。
+![eros-demo](http://upload.ouliu.net/i/20180122162536pcw67.gif)
 
 > eros 的 demo 很重要，建议在开发中，首先跟随 demo 编写几个页面，并保留其代码作为使用参考。
 
@@ -171,7 +168,7 @@ eros install 会让你选择下载依赖：
 ##### Server JS Bundle
 本地开发的时候（运行脚手架 `eros dev` 指令），脚手架 `eros-cli` 会通过读取配置文件来在特定端口跑一个服务，让你在本地访问到项目中 dist 下通过 webpack 打包生成的 JS Bundle。
 
-假如你配置的端口号是8899，在浏览器中输入`localhost:8899/dist` 便可以看到打包生成的 JS Bundle。
+假如你配置的端口号是8889，在浏览器中输入`localhost: 8889/dist` 便可以看到打包生成的 JS Bundle。
 
 而在不同调试载体通过 localhost 访问这些 JS Bundle 之前，**都需要确保在同一局域网内**，而在访问的时候，情况是不同的：
 
@@ -191,7 +188,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 127.0.0.1   app.weex-eros.com
 ```
 
-设置完了之后，在不同载体的浏览器中都能访问 `http://app.weex-eros.com/dist` 下的 JS Bundle 了。
+设置完了之后，在不同载体的浏览器中都能访问 `http://app.weex-eros.com:8889/dist` 下的 JS Bundle 了。
 ##### Client JS Bundle
 
 上面介绍了通过服务来访问 JS Bundle，那我们拔了真机拔了数据线，断了网，没了有 JS Bundle 来源，用户打开是一片空白怎么办？**答案就是 app 内置中 JS Bundle**，我们也叫这部分 JS Bundle 为`内置包`，这个过程叫`打内置包`。
@@ -240,9 +237,12 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 
 ### Hello Eros
 我们来简单开发一个 Hello World：
+
 1. 首先**关闭调试中的拦截器**，让 app 访问服务包，这时候刷新页面肯定是空白的，因为都没有服务。
+
 2. 项目根目录下运行开发服务 **`eros dev`**，运行成功之后刷新出现内置的 demo 页面，这是其实你已经可以任意修改 pages/eros-demo 中代码，刷新后看效果了，有兴趣可以到处试一试。
 > tips: 双击调试按钮即可刷新。
+
 3. 在 pages 目录下新建一个 `Hello.vue` 文件。
 ![Hello.vue](http://upload.ouliu.net/i/20171213143653v844z.jpeg)
 文件中写一些很简单的语法：
@@ -269,6 +269,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 }
 </style>
 ```
+
 4. 修改 **`eros.dev.js`** 中的 exports，如果不需要，可以把 eros-demo 中的路径都删掉，只填入新的文件入口 :
 ```js
 "exports": [
@@ -282,6 +283,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 ```
 
 这里注意上面两个是和 eros.native.js 中的 appBoard，mediator 一一对应的，如果这里两边修改没有对应上会导致报错，建议平时不用变动。
+
 5. 告诉 app 我要重新改变首页，修改 **eros.native.js** 中的 page.homePage 路径：
 ```js
 "page": {
@@ -295,6 +297,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 这时首页就已经开发好了：
 ![首页](http://upload.ouliu.net/i/20171213151248dyqs1.jpeg)
 下面我们修改做一个页面间的跳转，试一试 Widget:
+
 9. 再在 `pages `目录下新建一个页面 **`Eros.vue`**
 ```js
 <template>
@@ -313,6 +316,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
 }
 </style>
 ```
+
 10. 修改 **`eros.dev.js`** 告诉脚手架添加页面了:
 ```js
 "exports": [
@@ -326,6 +330,7 @@ iOS 模拟器比较特殊，是因为 iOS 模拟器和 Mac 共用一套网络设
     "js/pages/Eros.vue"
 ],
 ```
+
 11. 注册路由，修改 **`js/config/pages.js`**，清空 demo 中现有的配置:
 ```js
 export default {
@@ -336,7 +341,10 @@ export default {
 }
 ```
 这里的 url 是填写 dist 目录中打包出来 JS Bundle 的相对路径（现在并没有这个 JS Bundle，需要重启开发服务读取配置才会有），注意因为是 JS Bundle 所以以 .js 为结尾。
-12. 重启 eros dev，刷新一下，并无任何变化，这时候还无法跳转到新建的页面，因为只是配置了路由，并未触发跳转方法，我们需要修改下 **`Hello.vue`**:
+
+12. 重启 eros dev，刷新一下，并无任何变化，这时候还无法跳转到新建的页面，因为只是配置了路由，并未触发跳转方法，我们需要修改下 
+
+**`Hello.vue`**:
 ```js
 <template>
     <div style="margin-top: 50px;">
@@ -368,6 +376,7 @@ export default {
 }
 </style>
 ```
+
 13. 双击调试按钮刷新，跳转逻辑已经完成了！
 ![router](http://upload.ouliu.net/i/20171213154813lms38.gif)
 
@@ -403,7 +412,12 @@ $ eros build -d
 
 目前增量发布的搭建还是比较麻烦，当开发者开发完 app 之后可以参考 [eros-publish](https://github.com/bmfe/eros-publish) 来搭建增量发布的服务，有经验的同学也可以在发布机上部署 [eros-cli](https://github.com/bmfe/eros-cli)，来自行编写发布系统。
 
-就如已有 eros 开发者基于 `eros-publish` 编写了的自己增量发布系统 [lygtq-eros-publish](https://github.com/hodgevk/lygtq-eros-publish)，并开源，非常感谢 [hodgevk](https://github.com/hodgevk) 的贡献。
+就如已有 eros 开发者基于 `eros-publish` 编写了的自己增量发布系统 
+
+* [lygtq-eros-publish](https://github.com/hodgevk/lygtq-eros-publish)
+* [eros-node-server](https://github.com/shawn-tangsc/eros-node-server)
+
+并开源，非常感谢社区开发者的贡献。
 
 ### 总结
 就如官方文档中所说，在熟悉了 eros 之后可以快速开发中小型 app 应用，但 eros 还有很多的不足，需要更多的人加入进来完善他，最终是想给 vue 开发者们另一个舞台。
