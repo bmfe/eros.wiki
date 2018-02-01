@@ -1,3 +1,38 @@
+## 2018.02.01
+### 简述：
+* 目前可任意使用 echart 的大部分所有实例运行了！！！
+* 相同网络状况下减少了 eros install 60% 的时间
+* 只有第一次 eros init 模板的时候需要 eros install，其余后续更新只需要 eros update ios/android(没有 -- 哦) 即可，会更快
+* 原先的eros update 默认更新模板，现在变更为 eros update template xxxx，xxxx 为你要更新的路径
+* widget 单独优化出来一个命令 eros update widget
+
+### eros-template
+* 添加 `$format` 支持 bmchart 传递 options 中包含有方法的情况
+* add scripts/ios.install.sh
+* add scripts/android.install.sh
+* add scripts/ios.update.sh
+* add scripts/android.install.sh
+
+### ios-sdk
+* 适配 weex debug 1.0.0 版本，改回扫一扫调试；
+* 修复调用 toast message 传 Number 类型时崩溃的问题;
+* 优化 bmchat 图标组件，支持调用方法  setOptions 变更为 options
+
+### android-sdk
+* 修复未获得权限时多次点击图片可能出现返回多张图片问题。
+* 添加权限申请。
+* 将调试修改成扫一扫，并升级 weex debug.
+* 修复一些已知 bug
+* bmchart 支持传递方法 setOptions 变更为 options
+
+### eros-cli 
+* add: eros install ios
+* add: eros install android
+* add: eros update ios
+* add: eros update android
+* add: eros update template your_path
+* add: eros update widget
+
 ## 2018.01.24
 
 ### eros-template:
