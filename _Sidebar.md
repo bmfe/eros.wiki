@@ -36,6 +36,7 @@
 * [$camera](https://github.com/bmfe/eros-template/wiki/$camera)
 * [$pay](https://github.com/bmfe/eros-template/wiki/$pay)
 * [$font](https://github.com/bmfe/eros-template/wiki/$font)
+* [$format( echart 必看)](https://github.com/bmfe/eros-template/wiki/$format)
 
 ## module
 * [使用](https://github.com/bmfe/eros-template/wiki/module-使用)
