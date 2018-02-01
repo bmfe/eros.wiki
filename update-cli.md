@@ -4,6 +4,24 @@ $ npm i eros-cli -g
 ```
 
 # 更新日志
+## 2.0.4
+* fix: eros pack all 失效问题
+* fix: eros pack ios 失效问题
+* fix: eros pack android 失效问题
+
+## 2.0.3
+* add: eros pack all
+* add: eros pack ios
+* add: eros pack android
+
+## 2.0.2
+* add: eros install ios
+* add: eros install android
+* add: eros update ios
+* add: eros update android
+* add: eros update template your_path
+* add: eros update widget
+
 ## 2.0.1
 * fix: eros build 会打内置包的情况
 * add: eros pack --all 同时打两端的内置包
