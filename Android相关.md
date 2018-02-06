@@ -20,9 +20,9 @@ A: 如果发生此错误证明您没有执行
 ```
 eros install
 ``` 
-请您进图 eros 目录并执行 ```eros install```命令。
-如果您已经执行过命令还是发生错误，请查看 /platforms/android/WeexFrameworkWrapper 文件里面
-wxframework、sdk、bmwidget 文件夹。 如果不存在这3个文件夹，或者这3个文件夹里只有xxx.iml文件的话
+请您进入 eros 目录并执行 ```eros install```命令。
+如果您已经执行过命令还是发生错误，请查看 /platforms/android/WeexFrameworkWrapper 文件夹里面是否有
+wxframework、sdk、bmwidget 3个文件夹。 如果不存在这3个文件夹，或者这3个文件夹里只有xxx.iml文件的话
 那么您可能```eros install ```命令执行错误，或者执行失败了， 请确保您在eros的根目录执行命令（如：eros_demo目录）
 
 
