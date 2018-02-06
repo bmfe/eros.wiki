@@ -10,7 +10,7 @@ A:
    您可以将eros-demo/config/eros.native.js 文件里 jsServer 字段改成您的 ip (如果有端口记得加上)。
    然后请重新pack运行 Android程序
 
-## Q：## Q：Could not resolve project :wxframework.  (sdk、bmwidget)
+## Q：Could not resolve project :wxframework.  (sdk、bmwidget)
 ```
 Unable to resolve dependency for ':app@samplechannelDebug/compileClasspath': Could not resolve project :wxframework.
 ```
