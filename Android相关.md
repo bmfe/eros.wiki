@@ -10,11 +10,6 @@ A:
    您可以将eros-demo/config/eros.native.js 文件里 jsServer 字段改成您的 ip (如果有端口记得加上)。
    然后请重新pack运行 Android程序
 
-
-
-
-
-
 ## Q：Android 如何修改包名（同一个手机可以跑2个eros 项目）。
 
 A: (本答案由 网友 阿古和刘鹏 贡献~)  
@@ -39,3 +34,8 @@ Show in File
 Show in Project Structure dialog 
 ```
 A： 这时候您可以直接点击 Add Google Maven repository and sync project 等待编译完成即可
+
+## Q： 如何替换 Image 中默认图片
+A: 
+默认的图片位置. /platforms/android/WeexFrameworkWrapper/wxframework/src/main/res/drawable-xhdpi/place_holder.png
+如需替换可直接替换文件及可。
