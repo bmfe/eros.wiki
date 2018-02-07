@@ -82,7 +82,12 @@ router.toWebView({
         url: params.url || ''                   // 分享跳转 url
     }
 })
+//功能扩展
+我们在webView的环境（Window）上注入了一个 bmnative 对象，目前实现了一个关闭当前页面的方法 closePage(),
+- 调用方法
+bmnative.closePage()
 ```
+
 
 * 使用系统浏览器打开url `openBrowser(url)`
 
